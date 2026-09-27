@@ -1,0 +1,10 @@
+node_modules
+.next
+.npm-cache
+data/lime-raw.html
+.DS_Store
+next-env.d.ts
+fotografije/izvirniki
+Reference photos
+tsconfig.tsbuildinfo
+.netlify

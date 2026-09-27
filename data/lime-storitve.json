@@ -1,0 +1,597 @@
+{
+  "vir": "https://form.lime-booking.com/sl/pikanaistudio/service",
+  "zajeto": "2026-09-14T19:35:26.123Z",
+  "stevilo": 56,
+  "storitve": [
+    {
+      "id": 80152,
+      "ime": "DUO: Korejsko vihanje trepalnic + laminacija obrvi",
+      "skupina": "Glow paketi✨",
+      "minute": 90,
+      "cena": 90,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_80152_1_e4a43121.jpeg",
+      "opis": [
+        "Duo paket združuje korejsko vihanje trepalnic in laminacijo obrvi za naravno urejen in svež videz.",
+        "Trepalnice so privihane, negovane z bogato nego in po želji pobarvane.",
+        "Obrvi so oblikovane z metodo, ki fiksira dlačice v želeno smer, zaradi česar so videti polnejše, urejene in simetrične – brez vsakodnevnega oblikovanja.",
+        "Obstojnost obeh tretmajev je 5–6 tednov."
+      ]
+    },
+    {
+      "id": 37599,
+      "ime": "DUO: Vihanje trepalnic + laminacija obrvi",
+      "skupina": "Glow paketi✨",
+      "minute": 90,
+      "cena": 80,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37599_1_f502ab3e.jpeg",
+      "opis": [
+        "Duo paket združuje korejsko vihanje trepalnic in laminacijo obrvi za naravno urejen in svež videz.",
+        "Trepalnice so privihane, negovane z bogato nego in po želji pobarvane.",
+        "Obrvi so oblikovane z metodo, ki fiksira dlačice v želeno smer, zaradi česar so videti polnejše, urejene in simetrične – brez vsakodnevnega oblikovanja.",
+        "Obstojnost obeh tretmajev je 5–6 tednov."
+      ]
+    },
+    {
+      "id": 104917,
+      "ime": "Korean lash lift + urejanje obrvi",
+      "skupina": "Glow paketi✨",
+      "minute": 75,
+      "cena": 70,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_104917_1_c13aad3e.jpeg",
+      "opis": [
+        "Korejski Lash Lift + urejanje obrvi",
+        "Ob korejskem vihanju trepalnic prejmete urejanje obrvi po znižani ceni 5 € (redna cena 15 €). Popolna kombinacija za poudarjen, naraven pogled in urejene obrvi v enem obisku!"
+      ]
+    },
+    {
+      "id": 104918,
+      "ime": "Lash lift + urejanje obrvi",
+      "skupina": "Glow paketi✨",
+      "minute": 75,
+      "cena": 60,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_104918_1_443ec265.jpeg",
+      "opis": [
+        "Navadni Lash Lift + urejanje obrvi",
+        "Ob navadnem vihanju trepalnic prejmete urejanje obrvi po znižani ceni 5 € (redna cena 15 €). Popolna kombinacija za poudarjen, naraven pogled in urejene obrvi v enem obisku!"
+      ]
+    },
+    {
+      "id": 37605,
+      "ime": "Biab manikura",
+      "skupina": "Manikura",
+      "minute": 90,
+      "cena": 35,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37605_2_9d805373.jpeg",
+      "opis": [
+        "Vključuje urejanje obnohtne kožice, oblikovanje naravnih nohtov in lakiranje s BIAB. Krepi naravne nohte in je odličen za vse, ki vam je permanentno lakiranje premalo"
+      ]
+    },
+    {
+      "id": 170025,
+      "ime": "Spa manikura",
+      "skupina": "Manikura",
+      "minute": 45,
+      "cena": 20,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_170025_1_d9f5a2bf.jpeg",
+      "opis": [
+        "Spa manikura je naš luksuzen ritual za tvoje roke – popoln način, da pocrkljaš sebe in svojim rokam privoščiš nekaj več. Še posebej po poletju, ko so roke pogosto bolj suhe in žejne nege, ter v hladnejših dneh, ki prihajajo. Globinska nega kožo intenzivno nahrani, navlaži in ji povrne mehkobo.",
+        "Tretma vključuje:",
+        "piling in kopel za roke, maska za roke s cvetnimi lističi ter sproščujočo masažo."
+      ]
+    },
+    {
+      "id": 38080,
+      "ime": "Osnovna manikura",
+      "skupina": "Manikura",
+      "minute": 30,
+      "cena": 20,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_38080_1_6d916ff4.jpeg",
+      "opis": [
+        "Vključuje krajšanje in oblikovanje nohtov ter nego obnohtne kožice. Za popolno razvajanje roke zaključimo z nanosom oljčnega olja in prijetno masažo. Popolno za urejene, negovane in mehke roke – brez lakiranja."
+      ]
+    },
+    {
+      "id": 37581,
+      "ime": "Podaljševanje nohtov",
+      "skupina": "Manikura",
+      "minute": 120,
+      "cena": 45,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37581_1_023d995b.jpeg",
+      "opis": [
+        "Podaljševanje nohtov – hitro do popolnih in negovanih nohtov ✨",
+        "V našem salonu uporabljamo najnovejše tehnike podaljševanja, z dual formami ali na šablono, da ustvarimo dolge, lepo oblikovane in obstojne nohte. Idealno za izboljšanje dolžine ali popolno obliko naravnih nohtov. Cena je odvisna od dolžine podaljševanja, rezultat pa so urejeni in negovani nohti, ki bodo očarali vsak pogled."
+      ]
+    },
+    {
+      "id": 37585,
+      "ime": "Odstranjevanje in osnovna manikura",
+      "skupina": "Manikura",
+      "minute": 30,
+      "cena": 25,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37585_2_0899ebf2.jpeg",
+      "opis": [
+        "Pri tej storitvi nežno odstranimo gel ali BIAB, nohte pokrajšamo, uredimo in jih utrdimo z dodatno keratinsko nego. Za popolno razvajanje roke zaključimo z nanosom negovalnega olja in prijetno masažo."
+      ]
+    },
+    {
+      "id": 37584,
+      "ime": "Popravilo nohta",
+      "skupina": "Manikura",
+      "minute": 15,
+      "cena": 5,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37584_1_13c292f0.jpeg",
+      "opis": []
+    },
+    {
+      "id": 55459,
+      "ime": "Barvanje trepalnic",
+      "skupina": "Trepalnice",
+      "minute": 20,
+      "cena": 15,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_55459_1_5aa305e6.jpeg",
+      "opis": [
+        "nežno in obstojno 4-6 tednov, poudarjanje naravnih trepalnic za izrazitejši pogled brez vsakodnevnega nanašanja maskare. Trepalnice so videti temnejše, lepše definirane in bolj poudarjene."
+      ]
+    },
+    {
+      "id": 80150,
+      "ime": "Korejsko vihanje trepalnic",
+      "skupina": "Trepalnice",
+      "minute": 75,
+      "cena": 60,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_80150_2_374e8011.jpeg",
+      "opis": [
+        "Korejsko vihanje trepalnic – pozabite na maskaro! ✨",
+        "Privihane, močno negovane in po želji pobarvane trepalnice, ki vaš pogled poudarijo naravno in obstanejo 5–6 tednov. Rezultat? Večji volumen, daljše trepalnice in popolnoma urejen videz brez vsakodnevnega nanašanja maskare."
+      ]
+    },
+    {
+      "id": 37598,
+      "ime": "Klasično vihanje trepalnic",
+      "skupina": "Trepalnice",
+      "minute": 60,
+      "cena": 50,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37598_2_2e17e6c0.jpeg",
+      "opis": [
+        "Korejsko vihanje trepalnic – pozabite na maskaro! ✨",
+        "Privihane, močno negovane in po želji pobarvane trepalnice, ki vaš pogled poudarijo naravno in obstanejo 5–6 tednov. Rezultat? Večji volumen, daljše trepalnice in popolnoma urejen videz brez vsakodnevnega nanašanja maskare."
+      ]
+    },
+    {
+      "id": 80151,
+      "ime": "Laminacija obrvi z barvanjem",
+      "skupina": "Obrvi",
+      "minute": 60,
+      "cena": 45,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_80151_2_7f4f5687.jpeg",
+      "opis": [
+        "Trajno oblikovanje dačic, ki zdrži 6-8 tednov. Laminacija obrvi je proces pri katerem obrvem spremenimo obliko in jih privzdignemo, tako da dosežemo izgled polnejših in vedno urejenih obrvi. Po želji tudi pobarvamo."
+      ]
+    },
+    {
+      "id": 37593,
+      "ime": "Laminacija obrvi brez barvanja",
+      "skupina": "Obrvi",
+      "minute": 45,
+      "cena": 40,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37593_1_f16923aa.jpeg",
+      "opis": [
+        "Trajno oblikovanje dačic, ki zdrži 6-8 tednov. Laminacija obrvi je proces pri katerem obrvem spremenimo obliko in jih privzdignemo, tako da dosežemo izgled polnejših in vedno urejenih obrvi. Po želji tudi pobarvamo."
+      ]
+    },
+    {
+      "id": 37595,
+      "ime": "Klasično urejanje obrvi",
+      "skupina": "Obrvi",
+      "minute": 20,
+      "cena": 15,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37595_1_8608b803.jpeg",
+      "opis": [
+        "Storitev se začne s kratkim posvetom in izrisom oblike, prilagojene vašemu obrazu. Obrvi nato natančno uredimo z voskom in pinceto, da dosežemo čisto, simetrično in naravno obliko. Na koncu vam nudimo tudi mini posvet, kjer vam pokažemo, kako si lahko obrvi doma hitro popravite in poudarite."
+      ]
+    },
+    {
+      "id": 37597,
+      "ime": "Urejanje in barvanje obrvi",
+      "skupina": "Obrvi",
+      "minute": 30,
+      "cena": 18,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37597_1_ba3b0613.jpeg",
+      "opis": [
+        "Storitev se začne s kratkim posvetom in izrisom oblike, prilagojene vašemu obrazu. Obrvi barvamo glede na vašo naravno barvo. Nato natančno uredimo z voskom in pinceto, da dosežemo čisto, simetrično in naravno obliko. Na koncu vam nudimo tudi mini posvet, kjer vam pokažemo, kako si lahko obrvi doma hitro popravite in poudarite."
+      ]
+    },
+    {
+      "id": 37586,
+      "ime": "Klasična pedikura",
+      "skupina": "Pedikura",
+      "minute": 60,
+      "cena": 35,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37586_2_a32dfeb0.jpeg",
+      "opis": [
+        "Klasična pedikura – razvajanje za vaše noge ✨",
+        "Privoščite si popolno sprostitev! Vaša stopala bodo deležna zeliščne kopeli za pomiritev in mehčanje kože, natančnega pregleda, krajšanja in oblikovanja nohtov ter odstranitve trde kože. Nego zaključimo s pilingom in prijetno masažo, ki stopala osveži in nahrani. Rezultat so mehka, urejena in popolnoma negovana stopala – idealna za vsak dan ali posebne priložnosti."
+      ]
+    },
+    {
+      "id": 37588,
+      "ime": "Klasična pedikura + gelish lakiranje",
+      "skupina": "Pedikura",
+      "minute": 90,
+      "cena": 50,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37588_1_b47959a1.jpeg",
+      "opis": [
+        "Klasična pedikura z permanentnim lakiranjem – popolno razvajanje za vaše noge ✨",
+        "Privoščite si popolno sprostitev! Vaša stopala bodo deležna zeliščne kopeli za pomiritev in mehčanje kože, natančnega pregleda, krajšanja in oblikovanja nohtov ter odstranitve trde kože. Nego zaključimo s pilingom, prijetno masažo in permanentnim lakiranjem nohtov, ki zagotovi dolgotrajen sijoč videz. Rezultat so mehka, urejena in popolnoma negovana stopala – pripravljena, da zasijejo vsak dan ali ob posebnih priložnostih."
+      ]
+    },
+    {
+      "id": 117064,
+      "ime": "Klasična pedikura + biab lakiranje",
+      "skupina": "Pedikura",
+      "minute": 90,
+      "cena": 55,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_117064_2_64fa3bdb.jpeg",
+      "opis": [
+        "Klasična pedikura z permanentnim lakiranjem – popolno razvajanje za vaše noge ✨",
+        "Privoščite si popolno sprostitev! Vaša stopala bodo deležna zeliščne kopeli za pomiritev in mehčanje kože, natančnega pregleda, krajšanja in oblikovanja nohtov ter odstranitve trde kože. Nego zaključimo s pilingom, prijetno masažo in permanentnim lakiranjem nohtov, ki zagotovi dolgotrajen sijoč videz. Rezultat so mehka, urejena in popolnoma negovana stopala – pripravljena, da zasijejo vsak dan ali ob posebnih priložnostih."
+      ]
+    },
+    {
+      "id": 37589,
+      "ime": "Površinska suha pedikura + gelish lakiranje",
+      "skupina": "Pedikura",
+      "minute": 75,
+      "cena": 35,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37589_1_1b9ed304.jpeg",
+      "opis": [
+        "Vključuje krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov, obnohtne kože + Pemanentno lakiranje nohtov pod UV lučko"
+      ]
+    },
+    {
+      "id": 117065,
+      "ime": "Površinska suha pedikura + biab lakiranje",
+      "skupina": "Pedikura",
+      "minute": 75,
+      "cena": 40,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_117065_1_ce8887f2.jpeg",
+      "opis": [
+        "Vključuje krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov, obnohtne kože + biab lakiranje nohtov pod UV lučko"
+      ]
+    },
+    {
+      "id": 69361,
+      "ime": "Zahtevna pedikura",
+      "skupina": "Pedikura",
+      "minute": 120,
+      "cena": 50,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_69361_1_581cc977.jpeg",
+      "opis": [
+        "Medicinska pedikura – strokovna nega za zdrava in urejena stopala ✨",
+        "Privoščite svojim stopalom profesionalno nego, ki rešuje vraščene nohte, kurja očesa, otiščance, razpoke, bradavice in težave z glivicami. Po potrebi vključujemo tudi protetiko nohta za popolno obnovo. Rezultat so mehka, urejena in predvsem zdrava stopala, ki vas bodo spet razveseljevala vsak dan."
+      ]
+    },
+    {
+      "id": 85161,
+      "ime": "Posamezna sanacija glivičnega nohta z nohtno protetiko",
+      "skupina": "Pedikura",
+      "minute": 45,
+      "cena": 30,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 85158,
+      "ime": "Dodatno: sanacija glivičnega nohta",
+      "skupina": "Pedikura",
+      "minute": 20,
+      "cena": 12,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 85159,
+      "ime": "Dodatno: Sanacija vraščenega nohta s sponko",
+      "skupina": "Pedikura",
+      "minute": 20,
+      "cena": 15,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 85160,
+      "ime": "Posamezna sanacija kurjega očesa",
+      "skupina": "Pedikura",
+      "minute": 10,
+      "cena": 10,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 85162,
+      "ime": "Posamezno nameščanje sponke za vraščen noht",
+      "skupina": "Pedikura",
+      "minute": 45,
+      "cena": 30,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 37590,
+      "ime": "Odstran. laka + površinska pedikura",
+      "skupina": "Pedikura",
+      "minute": 45,
+      "cena": 20,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37590_1_61ec14dc.jpeg",
+      "opis": [
+        "Vključuje odstranjevanje permanentnega laka + krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov in obnohtne kože."
+      ]
+    },
+    {
+      "id": 37591,
+      "ime": "Odstran. laka + klasična spa pedikura",
+      "skupina": "Pedikura",
+      "minute": 60,
+      "cena": 35,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37591_1_74d19f44.jpeg",
+      "opis": [
+        "Vključuje odstranjevanje permanentega laka + Klasična pedikura - namakanje nog v zeliščni kopeli, pregled stopal, krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov, odstranjevanje trde kože, ter nego nohtov in stopal ( piling, masaža)."
+      ]
+    },
+    {
+      "id": 114673,
+      "ime": "Depilacija noge do kolen",
+      "skupina": "Depilacija",
+      "minute": 30,
+      "cena": 18,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114674,
+      "ime": "Depilacija nad koleni",
+      "skupina": "Depilacija",
+      "minute": 30,
+      "cena": 20,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114675,
+      "ime": "Depilacija celih nog",
+      "skupina": "Depilacija",
+      "minute": 40,
+      "cena": 28,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114676,
+      "ime": "Depilacija celih rok",
+      "skupina": "Depilacija",
+      "minute": 20,
+      "cena": 15,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114677,
+      "ime": "Depilacija podlahti",
+      "skupina": "Depilacija",
+      "minute": 15,
+      "cena": 12,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114678,
+      "ime": "Depilacija pazduhe",
+      "skupina": "Depilacija",
+      "minute": 20,
+      "cena": 10,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114679,
+      "ime": "Depilacija nad ustnico",
+      "skupina": "Depilacija",
+      "minute": 10,
+      "cena": 7,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114680,
+      "ime": "Depilacija nosu",
+      "skupina": "Depilacija",
+      "minute": 10,
+      "cena": 8,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114681,
+      "ime": "Depilacija - bikini MINI",
+      "skupina": "Depilacija",
+      "minute": 20,
+      "cena": 12,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114682,
+      "ime": "Depilacija - bikini GLOBOKI",
+      "skupina": "Depilacija",
+      "minute": 30,
+      "cena": 18,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114683,
+      "ime": "Brazilska depilacija - topel vosek",
+      "skupina": "Depilacija",
+      "minute": 30,
+      "cena": 24,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114686,
+      "ime": "Brazilska depilacija - filmski vosek",
+      "skupina": "Depilacija",
+      "minute": 40,
+      "cena": 28,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114687,
+      "ime": "PAKET: depilacija cele noge + brazilska (filmski vosek)",
+      "skupina": "Depilacija",
+      "minute": 70,
+      "cena": 47,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114688,
+      "ime": "PAKET: cele noge + brazilska + pazduhe (topel vosek)",
+      "skupina": "Depilacija",
+      "minute": 60,
+      "cena": 48,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114689,
+      "ime": "PAKET: Depilacija cele noge+brazilska+pazduhe (filmski vosek)",
+      "skupina": "Depilacija",
+      "minute": 75,
+      "cena": 52,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114690,
+      "ime": "PAKET: Depilacija noge do kolen+brazilska (topel vosek)",
+      "skupina": "Depilacija",
+      "minute": 40,
+      "cena": 37,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114691,
+      "ime": "PAKET:Depilacija noge do kolen+brazilska (filmski vosek)",
+      "skupina": "Depilacija",
+      "minute": 60,
+      "cena": 42,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114692,
+      "ime": "Depilacija trebuha",
+      "skupina": "Depilacija",
+      "minute": 30,
+      "cena": 24,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114693,
+      "ime": "Depilacija prsa",
+      "skupina": "Depilacija",
+      "minute": 30,
+      "cena": 24,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114694,
+      "ime": "Depilcija hrbet",
+      "skupina": "Depilacija",
+      "minute": 30,
+      "cena": 24,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114695,
+      "ime": "Depilacija ledvenega predela",
+      "skupina": "Depilacija",
+      "minute": 15,
+      "cena": 10,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 114696,
+      "ime": "PAKET: Depilacija prsa + hrbet",
+      "skupina": "Depilacija",
+      "minute": 45,
+      "cena": 40,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 37601,
+      "ime": "Powder brows - senčenje obrvi",
+      "skupina": "Permanentni makeup",
+      "minute": 120,
+      "cena": 150,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37601_1_63b9a57a.jpeg",
+      "opis": [
+        "Powder / Omre brows",
+        "Storitev začnemo s posvetom, kjer skupaj z vami pregledamo želje, obliko obrvi in priporočeno nego po postopku. Stranka prejme aftercare kremico.Nato sledi risanje oblike in izbira prave barve, da se doseže popolna simetrija in naraven videz.",
+        "Powder brows je tehnika senčenja obrvi. Rezultat so bolj polne, osvežene in simetrične obrvi. Obstojnost do 2 leti, po potrebi pa se lahko osveži za še lepši, prenovljen rezultat. Idealno za tiste, ki želijo popolne obrvi brez vsakodnevnega risanja.",
+        "Ob rezervaciji termina stranka prejme na mail vprašalnik o kontraindikacijah, s katerim zagotovimo, da je tretma varen in primeren za izvedbo."
+      ]
+    },
+    {
+      "id": 170026,
+      "ime": "Spa manikura",
+      "skupina": "Spa tretmaji",
+      "minute": 45,
+      "cena": 20,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_170026_1_e4ee5068.jpeg",
+      "opis": [
+        "Spa manikura je naš luksuzen ritual za tvoje roke – popoln način, da pocrkljaš sebe in svojim rokam privoščiš nekaj več. Še posebej po poletju, ko so roke pogosto bolj suhe in žejne nege, ter v hladnejših dneh, ki prihajajo. Globinska nega kožo intenzivno nahrani, navlaži in ji povrne mehkobo.",
+        "Tretma vključuje:",
+        "piling in kopel za roke, masko za roke s cvetnimi lističi ter sproščujočo masažo."
+      ]
+    },
+    {
+      "id": 37602,
+      "ime": "Microblading brows - tehnika vrisovanje dlačic",
+      "skupina": "Permanentni makeup",
+      "minute": 120,
+      "cena": 150,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37602_1_54d72a8f.jpeg",
+      "opis": [
+        "Microblading brows - tehnika vrisovanja dlačic",
+        "Storitev začnemo s posvetom, kjer skupaj z vami pregledamo želje, obliko obrvi in priporočeno nego po postopku. Stranka prejme aftercare kremico. Nato sledi risanje oblike in izbira prave barve, da se doseže popolna simetrija in naraven videz.",
+        "Gre za tehniko vrisovanja obrvi, pri kateri z izredno majhnim specialnim nožkom vrisujemo dlačice po posebnem zaporedju, ki tvori iluzijo naravnih obrvi..",
+        "Rezultat so bolj polne, osvežene in simetrične obrvi. Obstojnost do 2 leti, po potrebi pa se lahko osveži za še lepši, prenovljen rezultat. Idealno za tiste, ki želijo popolne obrvi brez vsakodnevnega risanja.",
+        "Ob rezervaciji termina stranka prejme na mail vprašalnik o kontraindikacijah, s katerim zagotovimo, da je tretma varen in primeren za izvedbo."
+      ]
+    },
+    {
+      "id": 37603,
+      "ime": "Lip Blush",
+      "skupina": "Permanentni makeup",
+      "minute": 150,
+      "cena": 180,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37603_1_f3d4ae5f.jpeg",
+      "opis": [
+        "Tretma se začne s posvetom, kjer skupaj z vami izberemo željeno barvo ustnic in izris oblike – lahko dosežemo naraven videz ali močnejšo barvo, podobno šminki.",
+        "Pogovorimo se tudi o negi po tretmaju, pri čemer stranka prejme aftercare kremico za nego doma.",
+        "Rezultat so mehke, urejene,simetrične in dolgotrajno barvane ustnice, ki vam prihranijo vsakodnevno nanašanje šminke in poudarijo vaš obraz na naraven način.",
+        "Obstojnost do 2 leti, po potrebi pa se lahko osveži za še lepši, prenovljen rezultat.",
+        "Ob rezervaciji termina stranka prejme na mail vprašalnik o kontraindikacijah, s katerim zagotovimo, da je tretma varen in primeren za izvedbo."
+      ]
+    }
+  ]
+}

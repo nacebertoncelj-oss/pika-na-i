@@ -1,0 +1,29 @@
+{
+  "name": "pika-na-i",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run cenik && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "cenik": "node scripts/osvezi-cenik.mjs",
+    "manjka": "node scripts/manjka.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "motion": "^13.2.0",
+    "next": "^16.3.5",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "sharp": "^0.35.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^26.5.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

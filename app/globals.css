@@ -1,0 +1,218 @@
+@import 'tailwindcss';
+
+/*
+  Vizualni jezik studia Pika na i.
+  Barve so povzete po fotografijah prostora in darilnem bonu: pesek, taupe, topla bela,
+  les, travertin in zlate armature. Nič hladnih sivin — vsaka nevtralna barva je topla.
+*/
+@theme {
+  --color-krem: #faf6f0;
+  --color-krem-topla: #f4ede2;
+  --color-pesek: #eae1d4;
+  --color-pesek-temna: #ded2c1;
+  --color-travertin: #cabfae;
+  --color-rjava: #3b302b;
+  --color-rjava-temna: #2a211d;
+  --color-cokolada: #4a3d36;
+  --color-besedilo: #2e2622;
+  --color-tiho: #7d7066;
+  --color-zlato: #b09266;
+  --color-zlato-svetlo: #d9c3a0;
+  --color-bela: #fffdfa;
+
+  --font-serif: var(--pisava-serif), 'Iowan Old Style', Georgia, serif;
+  --font-sans: var(--pisava-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-naslov: var(--t-pisava-naslov);
+
+  /* Tipografska lestvica. Vrednosti živijo v `--t-*` na :root; komponente uporabljajo samo `text-telo` in podobno. */
+  --text-drobno: var(--t-drobno);
+  --text-malo: var(--t-malo);
+  --text-telo: var(--t-telo);
+  --text-uvod: var(--t-uvod);
+  --text-nav: var(--t-nav);
+  --text-h3: var(--t-h3);
+  --text-h2-mala: var(--t-h2-mala);
+  --text-h2: var(--t-h2);
+  --text-h1: var(--t-h1);
+  --text-h1-velika: var(--t-h1-velika);
+
+  --font-weight-naslovna: var(--t-teza-naslov);
+  --font-weight-telo: var(--t-teza-telo);
+  --font-weight-oznaka: var(--t-teza-oznaka);
+
+  --radius-mehko: 1.25rem;
+  --radius-kartica: 1.5rem;
+  --radius-slika: 1.75rem;
+
+  --ease-mehko: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-dvig: 0 1px 2px rgb(59 48 43 / 0.04), 0 12px 32px -12px rgb(59 48 43 / 0.14);
+  --shadow-plavajoce: 0 2px 6px rgb(59 48 43 / 0.06), 0 20px 50px -20px rgb(59 48 43 / 0.22);
+}
+
+/* ————— Tipografska lestvica (izbrana različica »Mirna«) ————— */
+
+:root {
+  /*
+    Višina zaslona, kot jo obiskovalka vidi ob prihodu: `svh` je mali pogled (z vidno
+    vrstico brskalnika) in se ob drsenju NE spreminja — hero je zato vedno natanko en
+    zaslon, brez poskakovanja, ko se vrstica skrije. Navpični zrak sekcij je izpeljan
+    iz iste mere, da ritem strani sledi zaslonu in ne fiksnim remom.
+  */
+  --zaslon: 100svh;
+  --zrak-sekcije: clamp(4.5rem, 12svh, 8rem);
+  --zrak-sekcije-tesno: clamp(3.25rem, 8svh, 5rem);
+
+  --t-pisava-naslov: var(--font-serif);
+  --t-teza-naslov: 400;
+  --t-teza-telo: 400;
+  --t-teza-oznaka: 500;
+  --t-sled-naslov: -0.015em;
+  --t-visina-naslov: 1.12;
+
+  --t-drobno: 0.8125rem;
+  --t-malo: 0.9375rem;
+  --t-telo: 1rem;
+  --t-uvod: 1.125rem;
+  --t-nav: 0.9375rem;
+  --t-h3: 1.625rem;
+  --t-h2-mala: clamp(2rem, 1.2rem + 2.4vw, 2.75rem);
+  --t-h2: clamp(2.25rem, 1.2rem + 3vw, 3.5rem);
+  --t-h1: clamp(2.5rem, 1.4rem + 3.8vw, 4rem);
+  --t-h1-velika: clamp(2.6rem, 1.4rem + 4vw, 4.25rem);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /*
+      Okrasni elementi (zastor, sij) smejo seči čez rob, ne smejo pa razširiti strani.
+      Mora biti `hidden`, ne `clip`: mobilni Chromium ob `clip` še vedno razširi postavitveni
+      pogled na širino vsebine in pritrjeni elementi (navigacija, akcijska vrstica) zdrsnejo desno.
+    */
+    overflow-x: hidden;
+    /* Da sidra ne končajo pod plavajočo navigacijo. */
+    scroll-padding-top: 7rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--color-krem);
+    color: var(--color-besedilo);
+    font-family: var(--font-sans);
+    font-weight: var(--t-teza-telo);
+    font-size: var(--t-telo);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-naslov);
+    font-weight: var(--t-teza-naslov);
+    letter-spacing: var(--t-sled-naslov);
+    /* Slovenske strešice (č š ž) potrebujejo več zraka kot angleška velika črka. */
+    line-height: var(--t-visina-naslov);
+    text-wrap: balance;
+  }
+
+  p { text-wrap: pretty; }
+
+  ::selection {
+    background-color: var(--color-zlato-svetlo);
+    color: var(--color-rjava-temna);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-rjava);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Vsa gibanja so okras, nikoli nosilec informacije. */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Navpični zrak sekcij, izpeljan iz višine zaslona (glej --zrak-sekcije na :root). */
+  .sekcija-zrak { padding-block: var(--zrak-sekcije); }
+  .sekcija-zrak-tesno { padding-block: var(--zrak-sekcije-tesno); }
+
+  /* Drobna verzalka nad naslovom sekcije — nosilni ritem strani. */
+  .nadnaslov {
+    font-size: 0.75rem;
+    font-weight: var(--t-teza-oznaka);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-tiho);
+  }
+
+  .obrobljena-kartica {
+    background-color: var(--color-bela);
+    border: 1px solid color-mix(in oklab, var(--color-travertin) 45%, transparent);
+    border-radius: var(--radius-kartica);
+  }
+
+  /*
+    Podlage sekcij so polprosojne, da vzorec lokov v ozadju preseva skozi,
+    ritem svetlo/temnejše pa ostane. Temna (bg-rjava) je vedno polna.
+  */
+  .podlaga-krem { background-color: transparent; }
+  .podlaga-topla { background-color: color-mix(in oklab, var(--color-krem-topla) 55%, transparent); }
+  .podlaga-pesek { background-color: color-mix(in oklab, var(--color-pesek) 60%, transparent); }
+}
+
+/*
+  Lok povzema oblike niš in vrat v studiu.
+  Radij je odstoten, zato oblika ostane enaka, naj bo kader velik ali majhen —
+  z rem vrednostmi bi se pri spremembi višine lok splaščil ali zašpičil.
+*/
+.lok {
+  border-top-left-radius: 50% 34%;
+  border-top-right-radius: 50% 34%;
+  border-bottom-left-radius: var(--radius-slika);
+  border-bottom-right-radius: var(--radius-slika);
+}
+
+/* Neskončen pas fotografij v heroju. */
+@keyframes pas {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+.pas-drsi {
+  animation: pas var(--pas-trajanje, 70s) linear infinite;
+}
+
+.pas-drsi:hover,
+.pas-drsi:focus-within {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pas-drsi { animation: none; }
+}
+
+/* ————— Fotografije storitev ————— */
+
+/*
+  Fotografije iz Lime so bližnji, nasičeni kadri. Različica »Topla«: skoraj naravne, le
+  malenkost manj nasičene in za odtenek toplejše, s tanko kremno meglico, da sedejo v
+  paleto strani, ne da zbledijo. Ob prehodu z miško se povsem zbudijo.
+*/
+.slika-storitve {
+  filter: saturate(0.82) contrast(0.97) sepia(0.08);
+  transition: filter 0.7s var(--ease-mehko), transform 0.7s var(--ease-mehko);
+}
+.slika-storitve-prekrivka {
+  background: color-mix(in oklab, var(--color-krem-topla) 10%, transparent);
+  transition: opacity 0.7s var(--ease-mehko);
+}
+.group:hover .slika-storitve { filter: saturate(0.95) contrast(1) sepia(0.03); }
+.group:hover .slika-storitve-prekrivka { opacity: 0; }

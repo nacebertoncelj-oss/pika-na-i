@@ -1,0 +1,150 @@
+import cenik from '@/data/lime-storitve.json'
+
+export type Storitev = {
+  id: number
+  ime: string
+  minute: number
+  cena: number
+  slika: string | null
+  opis: string[]
+}
+
+export type Skupina = {
+  slug: string
+  ime: string
+  povzetek: string
+  storitve: Storitev[]
+  odCene: number
+  slika: string | null
+  /** CSS `object-position`, kadar sredina kadra ni tisto, kar hočemo pokazati. */
+  slikaPolozaj?: string
+}
+
+/**
+ * Imena skupin v Lime bookingu se še ne ujemajo z imeni na strani — Pika jih bo
+ * poenotila pri viru. Do takrat preslikamo tu. Ko bo Lime urejen, ostanejo ključi
+ * enaki vrednostim in ta tabela lahko odpade.
+ */
+const PRESLIKAVA_SKUPIN: Record<string, string> = {
+  'Glow paketi✨': 'Paketi',
+  'Permanentni makeup': 'Permanentni make-up',
+  'Spa tretmaji': 'Manikura', // ena sama storitev, dobesedna kopija Spa manikure
+}
+
+/**
+ * Vrstni red na strani: najprej to, kar ljudje najbolj iščejo.
+ *
+ * `slika` prevlada nad samodejnim izborom. Rabimo jo tam, kjer v Lime bookingu
+ * fotografij ni (depilacija) ali kjer prva storitev po ceni ne predstavlja skupine.
+ */
+const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string; slikaPolozaj?: string }[] = [
+  {
+    ime: 'Obrvi',
+    slug: 'obrvi',
+    povzetek: 'Oblikovanje, barvanje in laminacija. Obrvi so Pikina posebna strast.',
+  },
+  {
+    ime: 'Permanentni make-up',
+    slug: 'permanentni-make-up',
+    povzetek: 'Powder brows, microblading in lip blush. Obstojnost do dveh let.',
+  },
+  {
+    ime: 'Trepalnice',
+    slug: 'trepalnice',
+    povzetek: 'Korejsko in klasično vihanje ter barvanje. Pozabite na maskaro.',
+  },
+  {
+    ime: 'Manikura',
+    slug: 'manikura',
+    povzetek: 'BIAB, podaljševanje in spa ritual za roke.',
+  },
+  {
+    ime: 'Pedikura',
+    slug: 'pedikura',
+    povzetek: 'Od klasične in spa pedikure do zahtevne nege in sanacij.',
+  },
+  {
+    ime: 'Depilacija',
+    slug: 'depilacija',
+    povzetek: 'Celo telo, topel ali filmski vosek, ugodnejši paketi.',
+    // Nobena od 22 storitev depilacije nima fotografije v Lime, zato ima skupina svojo.
+    slika: '/fotke/skupine/depilacija.jpg',
+  },
+  {
+    ime: 'Paketi',
+    slug: 'paketi',
+    povzetek: 'Kombinacije dveh storitev v enem obisku, po ugodnejši ceni.',
+    // Prva storitev po ceni bi pokazala samo obrvi; paket sta dve storitvi, zato skupna fotografija.
+    slika: '/fotke/skupine/paketi.jpg',
+  },
+]
+
+/**
+ * Stranka je izrecna: vedno »studio«, nikoli »salon«. V Limeovih opisih se beseda
+ * ponekod še pojavi, zato jo popravimo ob izpisu, dokler ni urejena pri viru.
+ */
+const SKLONI_SALON: [RegExp, string][] = [
+  [/\bsalonu\b/gi, 'studiu'],
+  [/\bsalona\b/gi, 'studia'],
+  [/\bsalonom\b/gi, 'studiem'],
+  [/\bsalone\b/gi, 'studie'],
+  [/\bsalon\b/gi, 'studio'],
+]
+
+function brezSalona(besedilo: string) {
+  return SKLONI_SALON.reduce((v, [vzorec, zamenjava]) => v.replace(vzorec, zamenjava), besedilo)
+}
+
+/** Emoji v imenih storitev so v Lime, na strani jih ne potrebujemo. */
+const brezEmojijev = (v: string) => v.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '').trim()
+
+function ocisti(vrstica: (typeof cenik.storitve)[number]): Storitev & { skupina: string } {
+  return {
+    id: vrstica.id,
+    ime: brezEmojijev(vrstica.ime),
+    minute: vrstica.minute,
+    cena: vrstica.cena,
+    slika: vrstica.slika ? `/fotke/storitve/${vrstica.id}.jpg` : null,
+    opis: vrstica.opis.map((o) => brezSalona(brezEmojijev(o))),
+    skupina: PRESLIKAVA_SKUPIN[vrstica.skupina.trim()] ?? vrstica.skupina.trim(),
+  }
+}
+
+const vseOciscene = cenik.storitve.map(ocisti)
+
+export const skupine: Skupina[] = VRSTNI_RED.map(({ ime, slug, povzetek, slika, slikaPolozaj }) => {
+  const vSkupini = vseOciscene.filter((s) => s.skupina === ime)
+
+  // Spa manikura je v Lime podvojena v dveh skupinah — obdržimo prvo.
+  const brezPodvojenih = vSkupini.filter(
+    (s, i) => vSkupini.findIndex((d) => d.ime.toLowerCase() === s.ime.toLowerCase()) === i,
+  )
+
+  const storitve = brezPodvojenih.sort((a, b) => b.cena - a.cena)
+
+  return {
+    slug,
+    ime,
+    povzetek,
+    storitve,
+    odCene: storitve.length ? Math.min(...storitve.map((s) => s.cena)) : 0,
+    slika: slika ?? storitve.find((s) => s.slika)?.slika ?? null,
+    slikaPolozaj,
+  }
+}).filter((s) => s.storitve.length > 0)
+
+export const skupinaPoSlugu = (slug: string) => skupine.find((s) => s.slug === slug)
+
+export const vseStoritve = skupine.flatMap((s) => s.storitve)
+
+export function trajanje(minute: number) {
+  const ur = Math.floor(minute / 60)
+  const min = minute % 60
+  if (!ur) return `${min} min`
+  if (!min) return ur === 1 ? '1 ura' : `${ur} ure`
+  return `${ur} h ${min} min`
+}
+
+export function cenaEur(cena: number) {
+  return Number.isInteger(cena) ? `${cena} €` : `${cena.toFixed(2).replace('.', ',')} €`
+}

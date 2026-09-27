@@ -1,0 +1,7 @@
+# Netlify sam zazna Next.js in uporabi svoj runtime; tu je le ukaz za grajenje.
+# `npm run build` najprej osveži cenik iz Lime (z varovalko), nato zgradi stran.
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
