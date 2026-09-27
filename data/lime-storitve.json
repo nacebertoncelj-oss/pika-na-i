@@ -1,7 +1,7 @@
 {
   "vir": "https://form.lime-booking.com/sl/pikanaistudio/service",
-  "zajeto": "2026-09-14T19:35:26.123Z",
-  "stevilo": 56,
+  "zajeto": "2026-09-27T14:39:47.214Z",
+  "stevilo": 59,
   "storitve": [
     {
       "id": 80152,
@@ -70,8 +70,8 @@
       "id": 170025,
       "ime": "Spa manikura",
       "skupina": "Manikura",
-      "minute": 45,
-      "cena": 20,
+      "minute": 40,
+      "cena": 25,
       "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_170025_1_d9f5a2bf.jpeg",
       "opis": [
         "Spa manikura je naš luksuzen ritual za tvoje roke – popoln način, da pocrkljaš sebe in svojim rokam privoščiš nekaj več. Še posebej po poletju, ko so roke pogosto bolj suhe in žejne nege, ter v hladnejših dneh, ki prihajajo. Globinska nega kožo intenzivno nahrani, navlaži in ji povrne mehkobo.",
@@ -91,22 +91,10 @@
       ]
     },
     {
-      "id": 37581,
-      "ime": "Podaljševanje nohtov",
-      "skupina": "Manikura",
-      "minute": 120,
-      "cena": 45,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37581_1_023d995b.jpeg",
-      "opis": [
-        "Podaljševanje nohtov – hitro do popolnih in negovanih nohtov ✨",
-        "V našem salonu uporabljamo najnovejše tehnike podaljševanja, z dual formami ali na šablono, da ustvarimo dolge, lepo oblikovane in obstojne nohte. Idealno za izboljšanje dolžine ali popolno obliko naravnih nohtov. Cena je odvisna od dolžine podaljševanja, rezultat pa so urejeni in negovani nohti, ki bodo očarali vsak pogled."
-      ]
-    },
-    {
       "id": 37585,
       "ime": "Odstranjevanje in osnovna manikura",
       "skupina": "Manikura",
-      "minute": 30,
+      "minute": 45,
       "cena": 25,
       "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37585_2_0899ebf2.jpeg",
       "opis": [
@@ -209,8 +197,7 @@
       "cena": 35,
       "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37586_2_a32dfeb0.jpeg",
       "opis": [
-        "Klasična pedikura – razvajanje za vaše noge ✨",
-        "Privoščite si popolno sprostitev! Vaša stopala bodo deležna zeliščne kopeli za pomiritev in mehčanje kože, natančnega pregleda, krajšanja in oblikovanja nohtov ter odstranitve trde kože. Nego zaključimo s pilingom in prijetno masažo, ki stopala osveži in nahrani. Rezultat so mehka, urejena in popolnoma negovana stopala – idealna za vsak dan ali posebne priložnosti."
+        "Vaša stopala bodo deležna zeliščne kopeli za pomiritev in mehčanje kože, natančnega pregleda, krajšanja in oblikovanja nohtov ter odstranitve trde kože. Nego zaključimo s pilingom in krajšo masažo, ki stopala osveži in nahrani. Rezultat so mehka, urejena in popolnoma negovana stopala – idealna za vsak dan ali posebne priložnosti."
       ]
     },
     {
@@ -238,8 +225,19 @@
       ]
     },
     {
+      "id": 171918,
+      "ime": "Suha pedikura",
+      "skupina": "Pedikura",
+      "minute": 20,
+      "cena": 15,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_171918_1_a00216cd.jpeg",
+      "opis": [
+        "Zajema samo urejanje nohtov + brušenje pet, storitev lahko dodatno izberete pri spa pedikuri."
+      ]
+    },
+    {
       "id": 37589,
-      "ime": "Površinska suha pedikura + gelish lakiranje",
+      "ime": "Suha pedikura + gelish lakiranje",
       "skupina": "Pedikura",
       "minute": 75,
       "cena": 35,
@@ -250,13 +248,25 @@
     },
     {
       "id": 117065,
-      "ime": "Površinska suha pedikura + biab lakiranje",
+      "ime": "Suha pedikura + biab lakiranje",
       "skupina": "Pedikura",
       "minute": 75,
       "cena": 40,
       "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_117065_1_ce8887f2.jpeg",
       "opis": [
         "Vključuje krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov, obnohtne kože + biab lakiranje nohtov pod UV lučko"
+      ]
+    },
+    {
+      "id": 171708,
+      "ime": "Spa pedikura",
+      "skupina": "Pedikura",
+      "minute": 40,
+      "cena": 30,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_171708_1_b688891a.jpeg",
+      "opis": [
+        "Stopala razvajamo v sproščujoči kopeli, s pilingom, nanosom negovalne maske ter drugimi skrbno izbranimi izdelki, ki pomagajo do mehke, nežne in gladke kože.",
+        "Za piko na i vas čaka sproščujoča masaža stopal, ki celoten tretma zaključi z občutkom popolnega ugodja."
       ]
     },
     {
@@ -272,31 +282,16 @@
       ]
     },
     {
-      "id": 85161,
-      "ime": "Posamezna sanacija glivičnega nohta z nohtno protetiko",
-      "skupina": "Pedikura",
-      "minute": 45,
-      "cena": 30,
-      "slika": null,
-      "opis": []
-    },
-    {
-      "id": 85158,
-      "ime": "Dodatno: sanacija glivičnega nohta",
-      "skupina": "Pedikura",
-      "minute": 20,
-      "cena": 12,
-      "slika": null,
-      "opis": []
-    },
-    {
       "id": 85159,
-      "ime": "Dodatno: Sanacija vraščenega nohta s sponko",
+      "ime": "Zahtevna protetika 1 noht",
       "skupina": "Pedikura",
-      "minute": 20,
-      "cena": 15,
+      "minute": 15,
+      "cena": 20,
       "slika": null,
-      "opis": []
+      "opis": [
+        "Zahtevna protetika je namenjena nohtom, ki so poškodovani, manjkajoči, zelo skrajšani ali spremenjeni zaradi glivičnih oziroma drugih poškodb.",
+        "S posebno tehniko noht dogradimo z gelom, oblikujemo manjkajoči del in ga prilagodimo obliki ter dolžini ostalih nohtov. Cilj je doseči čim bolj naraven, urejen in estetsko enoten videz, tako da se dograjeni noht vizualno zlije z ostalimi."
+      ]
     },
     {
       "id": 85160,
@@ -309,16 +304,20 @@
     },
     {
       "id": 85162,
-      "ime": "Posamezno nameščanje sponke za vraščen noht",
+      "ime": "Nameščanje sponke 1 noht",
       "skupina": "Pedikura",
-      "minute": 45,
-      "cena": 30,
+      "minute": 30,
+      "cena": 20,
       "slika": null,
-      "opis": []
+      "opis": [
+        "Nameščanje sponke je postopek, namenjen sanaciji vraščenega nohta in usmerjanju njegove nadaljnje rasti.",
+        "Sponko namestimo na noht tako, da z nežnim in postopnim delovanjem pomaga dvigniti robove nohta ter jih usmeriti v pravilnejšo smer rasti. Namen postopka je zmanjšati pritisk na obnohtno kožo, izboljšati obliko nohta in omogočiti, da noht postopoma pravilno izraste.",
+        "Postopek je individualno prilagojen stanju in obliki nohta, za doseganje optimalnega rezultata pa je lahko potrebnih več zaporednih namestitev."
+      ]
     },
     {
       "id": 37590,
-      "ime": "Odstran. laka + površinska pedikura",
+      "ime": "Odstran. laka + suha pedikura",
       "skupina": "Pedikura",
       "minute": 45,
       "cena": 20,
@@ -348,11 +347,29 @@
       "opis": []
     },
     {
+      "id": 171922,
+      "ime": "Dodatno: francoska poslikava/babyboomer",
+      "skupina": "Pedikura",
+      "minute": 5,
+      "cena": 5,
+      "slika": null,
+      "opis": []
+    },
+    {
       "id": 114674,
       "ime": "Depilacija nad koleni",
       "skupina": "Depilacija",
       "minute": 30,
       "cena": 20,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 171923,
+      "ime": "Navadno lakiranje ( vaš lak)",
+      "skupina": "Pedikura",
+      "minute": 5,
+      "cena": 10,
       "slika": null,
       "opis": []
     },
@@ -364,6 +381,17 @@
       "cena": 28,
       "slika": null,
       "opis": []
+    },
+    {
+      "id": 171925,
+      "ime": "Popraravilo nohta",
+      "skupina": "Pedikura",
+      "minute": 10,
+      "cena": 8,
+      "slika": null,
+      "opis": [
+        "Lažje popravilo npr. zlomljen noht"
+      ]
     },
     {
       "id": 114676,
@@ -537,6 +565,31 @@
       "opis": []
     },
     {
+      "id": 170026,
+      "ime": "Spa manikura",
+      "skupina": "Spa tretmaji",
+      "minute": 40,
+      "cena": 25,
+      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_170026_1_e4ee5068.jpeg",
+      "opis": [
+        "Spa manikura je naš luksuzen ritual za tvoje roke – popoln način, da pocrkljaš sebe in svojim rokam privoščiš nekaj več. Še posebej po poletju, ko so roke pogosto bolj suhe in žejne nege, ter v hladnejših dneh, ki prihajajo. Globinska nega kožo intenzivno nahrani, navlaži in ji povrne mehkobo.",
+        "Tretma vključuje:",
+        "piling in kopel za roke, masko za roke s cvetnimi lističi ter sproščujočo masažo."
+      ]
+    },
+    {
+      "id": 171709,
+      "ime": "Spa pedikura",
+      "skupina": "Spa tretmaji",
+      "minute": 40,
+      "cena": 30,
+      "slika": null,
+      "opis": [
+        "Stopala razvajamo v sproščujoči kopeli, s pilingom, nanosom negovalne maske ter drugimi skrbno izbranimi izdelki, ki pomagajo do mehke, nežne in gladke kože.",
+        "Za piko na i vas čaka sproščujoča masaža stopal, ki celoten tretma zaključi z občutkom popolnega ugodja."
+      ]
+    },
+    {
       "id": 37601,
       "ime": "Powder brows - senčenje obrvi",
       "skupina": "Permanentni makeup",
@@ -548,19 +601,6 @@
         "Storitev začnemo s posvetom, kjer skupaj z vami pregledamo želje, obliko obrvi in priporočeno nego po postopku. Stranka prejme aftercare kremico.Nato sledi risanje oblike in izbira prave barve, da se doseže popolna simetrija in naraven videz.",
         "Powder brows je tehnika senčenja obrvi. Rezultat so bolj polne, osvežene in simetrične obrvi. Obstojnost do 2 leti, po potrebi pa se lahko osveži za še lepši, prenovljen rezultat. Idealno za tiste, ki želijo popolne obrvi brez vsakodnevnega risanja.",
         "Ob rezervaciji termina stranka prejme na mail vprašalnik o kontraindikacijah, s katerim zagotovimo, da je tretma varen in primeren za izvedbo."
-      ]
-    },
-    {
-      "id": 170026,
-      "ime": "Spa manikura",
-      "skupina": "Spa tretmaji",
-      "minute": 45,
-      "cena": 20,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_170026_1_e4ee5068.jpeg",
-      "opis": [
-        "Spa manikura je naš luksuzen ritual za tvoje roke – popoln način, da pocrkljaš sebe in svojim rokam privoščiš nekaj več. Še posebej po poletju, ko so roke pogosto bolj suhe in žejne nege, ter v hladnejših dneh, ki prihajajo. Globinska nega kožo intenzivno nahrani, navlaži in ji povrne mehkobo.",
-        "Tretma vključuje:",
-        "piling in kopel za roke, masko za roke s cvetnimi lističi ter sproščujočo masažo."
       ]
     },
     {
