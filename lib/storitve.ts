@@ -64,7 +64,9 @@ const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string;
     ime: 'Pedikura',
     slug: 'pedikura',
     povzetek: 'Od klasične in spa pedikure do zahtevne nege in sanacij.',
-    // Pikina želja: fotografije pedikure v Lime se ponavljajo in niso lepe, vrstice so brez njih.
+    // Pikina želja: fotografije pedikure v Lime se ponavljajo in niso lepe — vrstice so brez njih,
+    // kartica pa kaže pedikerski kotiček v studiu.
+    slika: '/fotke/studio/studio-42.jpg',
     brezSlik: true,
   },
   {
