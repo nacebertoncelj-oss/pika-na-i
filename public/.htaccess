@@ -1,0 +1,18 @@
+# Statični izvoz na Domencinem gostovanju (LiteSpeed/Apache).
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+# Vse na https in brez www.
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://pikanaistudio.com%{REQUEST_URI} [L,R=301]
+
+# Fotografije in zgrajene datoteke z imeni z zgoščeno vrednostjo se lahko dolgo hranijo.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

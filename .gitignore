@@ -12,3 +12,4 @@ tsconfig.tsbuildinfo
 # statični izvoz za Netlify drag and drop
 /netlify-drop
 /.next-export
+/pika-na-i-site.zip
