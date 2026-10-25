@@ -1,4 +1,3 @@
-import { Manjka } from '@/components/ui/Manjka'
 import { Puscica } from '@/components/ui/Gumb'
 import { Razkrij } from '@/components/ui/Razkrij'
 import { Sekcija, Vsebnik } from '@/components/ui/Sekcija'
@@ -55,7 +54,8 @@ export function Mnenja() {
                 <Puscica className="size-3.5" />
               </a>
             ) : (
-              <Manjka kaj="povezava za oceno na Googlu — profila podjetja najbrž še ni" />
+              // Google profila podjetja še ni — do takrat poziv brez povezave.
+              null
             )}
           </div>
         </Razkrij>

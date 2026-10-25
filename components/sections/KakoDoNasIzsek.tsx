@@ -1,5 +1,4 @@
 import { Gumb } from '@/components/ui/Gumb'
-import { Manjka } from '@/components/ui/Manjka'
 import { Razkrij } from '@/components/ui/Razkrij'
 import { Sekcija, Vsebnik } from '@/components/ui/Sekcija'
 import { Zastor } from '@/components/ui/Zastor'
@@ -34,12 +33,23 @@ export function KakoDoNasIzsek() {
 
             <div className="space-y-4">
               <Podatek naslov="Parkiranje">
-                <Manjka kaj="kje se parkira — brezplačno ali plačljivo, koliko mest" />
+                {kakoDoNas.parkiranje && <p className="text-telo leading-relaxed text-tiho">{kakoDoNas.parkiranje}</p>}
                 <p className="mt-3 text-telo leading-relaxed text-tiho">{kakoDoNas.hoja}</p>
               </Podatek>
-              <Podatek naslov="Pot od parkirišča">
-                <Manjka kaj="opis poti do vhoda po korakih, po možnosti s fotografijami" />
-              </Podatek>
+              {kakoDoNas.pot && (
+                <Podatek naslov="Pot od parkirišča">
+                  <ol className="space-y-2 text-telo leading-relaxed text-tiho">
+                    {kakoDoNas.pot.map((korak, i) => (
+                      <li key={i} className="flex gap-3">
+                        <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-pesek text-drobno tabular-nums text-besedilo/70">
+                          {i + 1}
+                        </span>
+                        <span>{korak}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </Podatek>
+              )}
               <Podatek naslov="Naročanje">
                 <p className="text-telo leading-relaxed text-tiho">{studio.poDogovoru}</p>
               </Podatek>
