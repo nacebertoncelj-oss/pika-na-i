@@ -81,7 +81,7 @@ export default async function SkupinaPage({ params }: Lastnosti) {
           <Pasica
             naslov="Kaj vam najbolj ustreza?"
             besedilo="Če niste prepričani, kaj izbrati, nas pokličite — svetujemo z veseljem in skupaj najdemo pravo storitev."
-            slika={{ src: '/fotke/studio/studio-52.jpg', alt: 'Cenik na stojalu v niši studia' }}
+            slika={{ src: '/fotke/studio/studio-61.jpg', alt: 'Niše s policami v studiu' }}
           >
             <Gumb href={studio.lime} target="_blank" rel="noopener" videz="svetli" puscica>
               Rezerviraj

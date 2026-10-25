@@ -2,7 +2,6 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 
 import { Galerija } from '@/components/sections/Galerija'
-import { GlavaStrani } from '@/components/ui/GlavaStrani'
 import { Gumb } from '@/components/ui/Gumb'
 import { Manjka } from '@/components/ui/Manjka'
 import { Pasica } from '@/components/ui/Pasica'
@@ -20,9 +19,7 @@ export const metadata: Metadata = {
 export default function ONasPage() {
   return (
     <>
-      <GlavaStrani nadnaslov="O nas" naslov="Sem Pika." />
-
-      <Sekcija tesno>
+      <Sekcija className="pt-32 lg:pt-40">
         <Vsebnik>
           <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
             <Razkrij>
@@ -68,7 +65,7 @@ export default function ONasPage() {
                 <li>
                   <div className="relative aspect-4/5 overflow-hidden rounded-slika bg-pesek">
                     {clanica.portret ? (
-                      <Image src={clanica.portret} alt={clanica.ime} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" />
+                      <Image src={clanica.portret} alt={clanica.ime} fill sizes="(max-width: 640px) 100vw, 33vw" className={`object-cover ${clanica.izrez ?? ''}`} />
                     ) : (
                       <div className="flex h-full items-center justify-center p-6">
                         <Manjka kaj={`portret — ${clanica.ime}`} kdo="Nace" />

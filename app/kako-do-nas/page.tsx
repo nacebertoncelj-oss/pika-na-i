@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { FotografijaZOznako } from '@/components/sections/FotografijaZOznako'
 import { GlavaStrani } from '@/components/ui/GlavaStrani'
-import { Gumb } from '@/components/ui/Gumb'
+import { Gumb, IkonaZemljevid } from '@/components/ui/Gumb'
 import { Manjka } from '@/components/ui/Manjka'
 import { Razkrij } from '@/components/ui/Razkrij'
 import { Sekcija, Vsebnik } from '@/components/ui/Sekcija'
@@ -29,11 +29,11 @@ export default function KakoDoNasPage() {
               zahteva pasico, na mobilnem pa krade drsenje. Povezava odpre telefonovo
               aplikacijo, ki zna navigirati in preračunati pot — česar slika ne zna.
             */}
-            <Gumb href={navigacija.studio} target="_blank" rel="noopener" velikost="velik" puscica>
-              Navigacija do studia
-            </Gumb>
-            <Gumb href={navigacija.parkirisce} target="_blank" rel="noopener" videz="obrobljeni" velikost="velik">
+            <Gumb href={navigacija.parkirisce} target="_blank" rel="noopener" velikost="velik" ikona={<IkonaZemljevid />}>
               Navigacija do parkirišča
+            </Gumb>
+            <Gumb href={navigacija.studio} target="_blank" rel="noopener" videz="obrobljeni" velikost="velik" ikona={<IkonaZemljevid />}>
+              Navigacija do studia
             </Gumb>
           </div>
         }
@@ -44,13 +44,8 @@ export default function KakoDoNasPage() {
           <Zastor>
           <div className="grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
             <Razkrij>
-              {kakoDoNas.ulica ? (
-                <FotografijaZOznako {...kakoDoNas.ulica} />
-              ) : (
-                <div className="flex aspect-4/3 items-center justify-center rounded-kartica bg-pesek p-10 text-center ring-1 ring-travertin/40">
-                  <Manjka kaj="fotografija studia z ulice — pogled od tam, kjer pride stranka, z vidnimi vrati v živi meji" />
-                </div>
-              )}
+              {/* Na širokem zaslonu je slika visoka toliko kot besedilo ob njej; izrez ohrani obok, nišo in mizo. */}
+              <FotografijaZOznako {...kakoDoNas.glavna} razmerje="aspect-4/3 lg:aspect-auto lg:h-full" pozicija="50% 52%" />
             </Razkrij>
 
             <Razkrij zamik={0.1}>
@@ -74,23 +69,6 @@ export default function KakoDoNasPage() {
                   <p className="mt-3 text-telo leading-relaxed text-tiho">{kakoDoNas.hoja}</p>
                 </Blok>
 
-                <Blok naslov="Pot od parkirišča do vhoda">
-                  {kakoDoNas.pot ? (
-                    <ol className="space-y-3 text-telo leading-relaxed text-tiho">
-                      {kakoDoNas.pot.map((korak, i) => (
-                        <li key={i} className="flex gap-3">
-                          <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-pesek text-drobno tabular-nums text-besedilo/70">
-                            {i + 1}
-                          </span>
-                          <span>{korak}</span>
-                        </li>
-                      ))}
-                    </ol>
-                  ) : (
-                    <Manjka kaj="opis poti po korakih" kdo="Nace" />
-                  )}
-                </Blok>
-
                 <Blok naslov="Naročanje">
                   <p className="text-telo leading-relaxed text-tiho">{studio.poDogovoru}</p>
                   <div className="mt-4 flex flex-wrap gap-3">
@@ -105,6 +83,44 @@ export default function KakoDoNasPage() {
               </div>
             </Razkrij>
           </div>
+          </Zastor>
+        </Vsebnik>
+      </Sekcija>
+
+      {/* Pot po korakih, za tiste, ki ne uporabljajo navigacije. */}
+      <Sekcija podlaga="topla" tesno>
+        <Vsebnik>
+          <Zastor>
+            <Razkrij>
+              <p className="nadnaslov mb-5">Brez navigacije</p>
+              <h2 className="text-h2-mala">Od parkirišča do vhoda.</h2>
+            </Razkrij>
+
+            <ol className="mt-10 grid gap-10 md:grid-cols-3">
+              {[
+                { slika: kakoDoNas.zemljevid, razmerje: 'aspect-4/3' },
+                { slika: kakoDoNas.pogled, razmerje: 'aspect-4/3' },
+                { slika: kakoDoNas.ulica, razmerje: 'aspect-4/3' },
+              ].map(({ slika, razmerje }, i) => (
+                <Razkrij key={i} zamik={i * 0.08}>
+                  <li className="space-y-4">
+                    {slika ? (
+                      <FotografijaZOznako {...slika} razmerje={razmerje} />
+                    ) : (
+                      <div className="flex aspect-4/3 items-center justify-center rounded-kartica bg-pesek p-6 text-center ring-1 ring-travertin/40">
+                        <Manjka kaj="fotografija vhoda z ulice" />
+                      </div>
+                    )}
+                    <div className="flex gap-3 text-telo leading-relaxed text-tiho">
+                      <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-rjava text-drobno tabular-nums text-krem">
+                        {i + 1}
+                      </span>
+                      <span>{kakoDoNas.pot?.[i]}</span>
+                    </div>
+                  </li>
+                </Razkrij>
+              ))}
+            </ol>
           </Zastor>
         </Vsebnik>
       </Sekcija>

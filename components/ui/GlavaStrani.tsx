@@ -5,6 +5,7 @@ import { Vsebnik } from '@/components/ui/Sekcija'
 /**
  * Enotna glava podstrani. Zgornji zrak je razmik od plavajoče navigacije (fiksen),
  * spodnji sledi ritmu sekcij, izpeljanemu iz višine zaslona (glej --zrak-sekcije-tesno).
+ * Oboje je na treh četrtinah prvotne mere — glava je bila prezračna.
  */
 export function GlavaStrani({
   nadnaslov,
@@ -18,7 +19,7 @@ export function GlavaStrani({
   otrok?: ReactNode
 }) {
   return (
-    <div className="podlaga-topla pb-(--zrak-sekcije-tesno) pt-36 sm:pt-44">
+    <div className="podlaga-krem pb-[calc(var(--zrak-sekcije-tesno)*0.75)] pt-27 sm:pt-33">
       <Vsebnik>
         <p className="nadnaslov mb-5">{nadnaslov}</p>
         <h1 className="max-w-3xl text-h1">{naslov}</h1>

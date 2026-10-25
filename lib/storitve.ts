@@ -18,6 +18,8 @@ export type Skupina = {
   slika: string | null
   /** CSS `object-position`, kadar sredina kadra ni tisto, kar hočemo pokazati. */
   slikaPolozaj?: string
+  /** Vrstice storitev brez sličic (pedikura). */
+  brezSlik?: true
 }
 
 /**
@@ -37,7 +39,7 @@ const PRESLIKAVA_SKUPIN: Record<string, string> = {
  * `slika` prevlada nad samodejnim izborom. Rabimo jo tam, kjer v Lime bookingu
  * fotografij ni (depilacija) ali kjer prva storitev po ceni ne predstavlja skupine.
  */
-const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string; slikaPolozaj?: string }[] = [
+const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string; slikaPolozaj?: string; brezSlik?: true }[] = [
   {
     ime: 'Obrvi',
     slug: 'obrvi',
@@ -62,6 +64,8 @@ const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string;
     ime: 'Pedikura',
     slug: 'pedikura',
     povzetek: 'Od klasične in spa pedikure do zahtevne nege in sanacij.',
+    // Pikina želja: fotografije pedikure v Lime se ponavljajo in niso lepe, vrstice so brez njih.
+    brezSlik: true,
   },
   {
     ime: 'Depilacija',
@@ -112,7 +116,7 @@ function ocisti(vrstica: (typeof cenik.storitve)[number]): Storitev & { skupina:
 
 const vseOciscene = cenik.storitve.map(ocisti)
 
-export const skupine: Skupina[] = VRSTNI_RED.map(({ ime, slug, povzetek, slika, slikaPolozaj }) => {
+export const skupine: Skupina[] = VRSTNI_RED.map(({ ime, slug, povzetek, slika, slikaPolozaj, brezSlik }) => {
   const vSkupini = vseOciscene.filter((s) => s.skupina === ime)
 
   // Spa manikura je v Lime podvojena v dveh skupinah — obdržimo prvo.
@@ -121,21 +125,51 @@ export const skupine: Skupina[] = VRSTNI_RED.map(({ ime, slug, povzetek, slika, 
   )
 
   const storitve = brezPodvojenih.sort((a, b) => b.cena - a.cena)
+  // Fotografija skupine (kartice) ostane tudi tam, kjer vrstice storitev nimajo svoje.
+  const slikaSkupine = slika ?? storitve.find((s) => s.slika)?.slika ?? null
 
   return {
     slug,
     ime,
     povzetek,
-    storitve,
+    storitve: brezSlik ? storitve.map((s) => ({ ...s, slika: null })) : storitve,
     odCene: storitve.length ? Math.min(...storitve.map((s) => s.cena)) : 0,
-    slika: slika ?? storitve.find((s) => s.slika)?.slika ?? null,
+    slika: slikaSkupine,
     slikaPolozaj,
+    brezSlik,
   }
 }).filter((s) => s.storitve.length > 0)
 
 export const skupinaPoSlugu = (slug: string) => skupine.find((s) => s.slug === slug)
 
 export const vseStoritve = skupine.flatMap((s) => s.storitve)
+
+/** Storitev z vedenjem o skupini — za skupni katalog, kjer skupine niso več stene. */
+export type KatalogVnos = Storitev & {
+  skupina: string
+  skupinaSlug: string
+  /** Fotografija skupine kot nadomestek, kadar storitev svoje nima. */
+  skupinaSlika: string | null
+  /** Vrstni red v skupini (po ceni navzdol) — »priporočeno« razvrščanje. */
+  vrstniRed: number
+}
+
+export const katalog: KatalogVnos[] = skupine.flatMap((s) =>
+  s.storitve.map((st, i) => ({
+    ...st,
+    skupina: s.ime,
+    skupinaSlug: s.slug,
+    skupinaSlika: s.brezSlik ? null : s.slika,
+    vrstniRed: i,
+  })),
+)
+
+/**
+ * Lime sprejme `?service=<id>` in seznam skrči na to eno storitev (preverjeno v živo
+ * 27. 9. 2026). Ni dokumentirano — če neha delovati, pade nazaj na splošno naročanje.
+ */
+export const povezavaRezervacije = (limeUrl: string, id?: number) =>
+  id ? `${limeUrl}?service=${id}` : limeUrl
 
 export function trajanje(minute: number) {
   const ur = Math.floor(minute / 60)

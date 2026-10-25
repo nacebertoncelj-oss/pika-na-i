@@ -8,3 +8,7 @@ fotografije/izvirniki
 Reference photos
 tsconfig.tsbuildinfo
 .netlify
+
+# statični izvoz za Netlify drag and drop
+/netlify-drop
+/.next-export

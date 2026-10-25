@@ -108,7 +108,20 @@ export function Noga() {
 
         <div className="flex flex-col gap-4 border-t border-krem/12 pt-8 text-malo text-krem/45 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {studio.polnoIme}. Vse pravice pridržane.</p>
-          <p>Piškotkov ne uporabljamo.</p>
+          <p className="flex flex-wrap gap-x-5">
+            <span>Piškotkov ne uporabljamo.</span>
+            <span>
+              Spletna stran:{' '}
+              <a
+                href="https://www.instagram.com/berna.digital"
+                target="_blank"
+                rel="noopener"
+                className="underline decoration-krem/30 underline-offset-4 transition-colors hover:text-krem"
+              >
+                Berna
+              </a>
+            </span>
+          </p>
         </div>
       </Vsebnik>
     </footer>

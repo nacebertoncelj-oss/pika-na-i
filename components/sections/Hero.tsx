@@ -65,10 +65,13 @@ export function Hero() {
           initial={mirno ? false : { opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ ...prehod, delay: zadnjiZamik + 0.08 }}
-          className="mt-6 flex justify-center sm:mt-8"
+          className="mt-6 flex flex-wrap justify-center gap-3 sm:mt-8"
         >
           <Gumb href={studio.lime} target="_blank" rel="noopener" velikost="velik" puscica>
             Rezerviraj termin
+          </Gumb>
+          <Gumb href="/kako-do-nas" videz="obrobljeni" velikost="velik">
+            Kako do nas
           </Gumb>
         </motion.div>
       </Vsebnik>

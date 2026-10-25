@@ -14,7 +14,7 @@ export function StoritvePregled() {
           <GlavaSekcije
             nadnaslov="Storitve"
             naslov="Kaj ponujamo v studiu"
-            uvod="Od obrvi in trepalnic do nohtov, pedikure in depilacije. Cene so pri vsaki storitvi zapisane, termin rezervirate na spletu."
+            uvod="Izbirate lahko med različnimi tehnikami oblikovanja in urejanja obrvi, vihanja trepalnic, BIAB manikuro, podaljševanjem nohtov, različnimi vrstami pedikure ter depilacijo telesa."
           />
         </Razkrij>
 
@@ -23,7 +23,7 @@ export function StoritvePregled() {
             <Razkrij key={skupina.slug} zamik={Math.min(i, 5) * 0.06}>
               <li className="h-full">
                 <Link
-                  href={`/storitve/${skupina.slug}`}
+                  href={`/storitve?skupina=${skupina.slug}`}
                   className="group flex h-full flex-col overflow-hidden rounded-kartica bg-bela ring-1 ring-travertin/35 transition-all duration-500 ease-mehko hover:shadow-plavajoce hover:ring-travertin/60"
                 >
                   {/* Fotografije iz Lime so ležeče 3:2. Pokončni okvir jim je odrezal skoraj polovico

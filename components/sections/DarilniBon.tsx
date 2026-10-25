@@ -31,12 +31,8 @@ export function DarilniBon() {
                 </Gumb>
               </div>
 
-              <div className="mt-8 border-t border-travertin/50 pt-6 text-telo text-tiho">
-                <p>
-                  Prevzem v studiu · {studio.naslov}, {studio.posta}
-                </p>
-                <p className="mt-2">{studio.poDogovoru}</p>
-              </div>
+              {/* Na širokem zaslonu ob besedilu; na telefonu pod fotografijo (spodaj). */}
+              <Prevzem className="mt-8 hidden lg:block" />
             </div>
           </Razkrij>
 
@@ -51,8 +47,21 @@ export function DarilniBon() {
               )}
             </div>
           </Razkrij>
+
+          <Prevzem className="lg:hidden" />
         </div>
       </Vsebnik>
     </Sekcija>
+  )
+}
+
+function Prevzem({ className = '' }: { className?: string }) {
+  return (
+    <div className={`border-t border-travertin/50 pt-6 text-telo text-tiho ${className}`}>
+      <p>
+        Prevzem v studiu · {studio.naslov}, {studio.posta}
+      </p>
+      <p className="mt-2">{studio.poDogovoru}</p>
+    </div>
   )
 }

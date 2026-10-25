@@ -3,7 +3,6 @@ import { Cormorant_Garamond, Poppins } from 'next/font/google'
 
 import { Navigacija } from '@/components/layout/Navigacija'
 import { Noga } from '@/components/layout/Noga'
-import { AkcijskaVrstica } from '@/components/layout/AkcijskaVrstica'
 import { Ozadje } from '@/components/layout/Ozadje'
 import { studio } from '@/lib/vsebina'
 
@@ -25,6 +24,7 @@ const sans = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://pikanaistudio.com'),
+  authors: [{ name: 'Berna', url: 'https://www.instagram.com/berna.digital' }],
   title: {
     default: 'Pika na i · Kozmetični studio v Kranju',
     template: '%s · Pika na i',
@@ -83,7 +83,6 @@ export default function KorenskaPostavitev({ children }: { children: React.React
         <Navigacija />
         <main id="vsebina">{children}</main>
         <Noga />
-        <AkcijskaVrstica />
 
         <script
           type="application/ld+json"

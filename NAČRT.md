@@ -198,7 +198,7 @@ data/lime-storitve.json zajeti cenik (56 storitev)
 scripts/osvezi-cenik.mjs   zajem iz Lime z varovalko
 scripts/manjka.mjs      prešteje vidne zaplate manjkajoče vsebine
 components/ui/          Gumb · Sekcija · Razkrij · Harmonika · Manjka · GlavaStrani
-components/layout/      Navigacija · Noga · AkcijskaVrstica · Logotip
+components/layout/      Navigacija · Noga · Logotip
 components/sections/    sekcije domače strani + CenikSkupine
 public/fotke/storitve/  29 pravih fotografij, prenesenih iz Lime
 ```

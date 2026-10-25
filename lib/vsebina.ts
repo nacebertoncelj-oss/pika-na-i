@@ -29,7 +29,7 @@ export const studio = {
 
 export const hero = {
   naslov: 'Popolnost ni naključje, je pika na i.',
-  podnaslov: 'Butični kozmetični studio v Kranju — obrvi, nohti, trepalnice in pedikura.',
+  podnaslov: 'Butični kozmetični studio v Kranju.',
   /**
    * Pet velikih kadrov iz brandingovega fotografiranja: izmenjujeta se prostor in
    * človek, da pas ni samo katalog interierja.
@@ -37,7 +37,7 @@ export const hero = {
   fotografije: [
     { src: '/fotke/studio/studio-59.jpg', alt: 'Niša z osvetljenimi policami lakov' },
     { src: '/fotke/proces/proces-05.jpg', alt: 'Oblikovanje obrvi v studiu' },
-    { src: '/fotke/studio/studio-65.jpg', alt: 'Kamniti umivalnik z zlato armaturo' },
+    { src: '/fotke/studio/studio-42.jpg', alt: 'Kotiček za pedikuro' },
     { src: '/fotke/studio/studio-47.jpg', alt: 'Kava v studiu' },
     { src: '/fotke/studio/studio-44.jpg', alt: 'Notranjost studia z lokom' },
   ],
@@ -109,6 +109,8 @@ export const ekipa = [
     vloga: 'Nohti',
     opis: 'Strokovnjakinja za nohte — od BIAB manikure do podaljševanja in oblikovanja.',
     portret: '/fotke/neja/neja-20260819.jpg',
+    /** Kader je cel, pri Piki in Urški do pasu — približamo, da so obrazi enako veliki. */
+    izrez: 'scale-[1.3] origin-top',
   },
 ]
 
@@ -118,7 +120,7 @@ export const galerija = [
   { src: '/fotke/studio/studio-51.jpg', alt: 'Stena z laki' },
   { src: '/fotke/studio/studio-67.jpg', alt: 'Fotelj v jutranji svetlobi' },
   { src: '/fotke/studio/studio-58.jpg', alt: 'Umivalnik z zlato armaturo' },
-  { src: '/fotke/studio/studio-42.jpg', alt: 'Pedikerski stoli ob rastlini' },
+  { src: '/fotke/studio/studio-62.jpg', alt: 'Niše s policami' },
 ]
 
 export const bon = {
@@ -237,8 +239,36 @@ export const kakoDoNas = {
   /** Zračna razdalja med pinoma je ~230 m; zaokroženo na pošteno oceno hoje. */
   hoja: 'Od parkirišča je do studia približno 230 m, kake tri minute hoje.',
 
-  parkiranje: null as string | null,
-  pot: null as string[] | null,
+  parkiranje:
+    'Na zračnem posnetku sta označeni dve parkirišči, kjer lahko pustite avto. Izberite tisto, ki vam je bližje.' as
+      | string
+      | null,
+  pot: [
+    'Avto pustite na enem od dveh označenih parkirišč.',
+    'Od parkirišča sledite ulici proti studiu — studio se vidi v daljavi, na fotografiji je označen.',
+    'Vhod je skozi vrata v živi meji.',
+  ] as string[] | null,
+
+  /** Glavna fotografija strani: pogled skozi obok v studio. */
+  glavna: {
+    src: '/fotke/pot/studio-obok.jpg',
+    alt: 'Pogled skozi obok v studio Pika na i',
+    oznaka: null,
+  },
+
+  /** Zračni posnetek z obema parkiriščema in smerjo do salona; oznake so vrisane v sliko. */
+  zemljevid: {
+    src: '/fotke/pot/parkirisca-zrak.jpg',
+    alt: 'Zračni posnetek okolice studia z označenima parkiriščema in smerjo do Pikinega salona',
+    oznaka: null,
+  },
+
+  /** Pogled po ulici proti studiu; napis »Pikin salon« je vrisan v sliko. */
+  pogled: {
+    src: '/fotke/pot/ulica-pogled.jpg',
+    alt: 'Pogled po ulici proti studiu, ki je označen s krogom',
+    oznaka: null,
+  },
 
   /**
    * Pogled z ulice z namigom, kje se vstopi.
@@ -267,5 +297,5 @@ export const navigacija = {
 export const skrivnost = {
   slika: '/fotke/skrito/obok.jpg',
   alt: 'Dedek in fant med gradnjo oboka v studiu',
-  stavek: 'Nekateri oboki nosijo strop. Ta nosi spomin. 🤎',
+  stavek: 'Nekateri oboki nosijo strop, ta nosi spomin.',
 }

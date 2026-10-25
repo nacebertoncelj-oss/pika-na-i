@@ -13,15 +13,21 @@ export function FotografijaZOznako({
   src,
   alt,
   oznaka,
+  razmerje = 'aspect-3/2',
+  pozicija,
 }: {
   src: string
   alt: string
   oznaka: { x: number; y: number; napis: string } | null
+  /** Tailwind razred razmerja; privzeto 3:2. */
+  razmerje?: string
+  /** CSS object-position, ko je izrez ožji od fotografije (npr. '50% 55%'). */
+  pozicija?: string
 }) {
   return (
-    <figure className="relative overflow-hidden rounded-kartica bg-pesek ring-1 ring-travertin/40">
-      <div className="relative aspect-3/2">
-        <Image src={src} alt={alt} fill sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
+    <figure className="relative h-full overflow-hidden rounded-kartica bg-pesek ring-1 ring-travertin/40">
+      <div className={`relative ${razmerje}`}>
+        <Image src={src} alt={alt} fill sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" style={pozicija ? { objectPosition: pozicija } : undefined} />
 
         {oznaka && (
         <div

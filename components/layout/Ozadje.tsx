@@ -25,6 +25,14 @@ function Loki() {
   const mirno = useReducedMotion()
   // Vzorec drsi na tretjino hitrosti vsebine — dovolj, da se čuti globina, ne dovolj, da moti.
   const y = useTransform(scrollY, (v) => (mirno ? 0 : -v * 0.35))
+  // Vzorec je poln v glavi vsake strani (hero in glava podstrani), nato ga ob drsenju zadušimo,
+  // da ne tekmuje z besedilom in karticami v vsebini.
+  const prosojnost = useTransform(scrollY, (v) => {
+    // Ob hidraciji je vrednost drsenja lahko še nedoločena — brez varovalke pride NaN.
+    const polovica = (typeof window === 'undefined' ? 800 : window.innerHeight || 800) * 0.5
+    const t = Math.min(1, Math.max(0, (v || 0) / polovica))
+    return 0.6 - t * 0.38
+  })
 
   return (
     <>
@@ -34,8 +42,8 @@ function Loki() {
         v zgornjem desnem kotu cel lok — skrivni lok (SkritiObok) je vedno prvi z desne na vrhu.
       */}
       <motion.div
-        style={{ y, backgroundImage: lokPloscica, backgroundSize: '220px 300px', backgroundPosition: 'right 0 top 100vh' }}
-        className="absolute inset-x-0 -top-[100vh] h-[400vh] opacity-60"
+        style={{ y, opacity: prosojnost, backgroundImage: lokPloscica, backgroundSize: '220px 300px', backgroundPosition: 'right 0 top 100vh' }}
+        className="absolute inset-x-0 -top-[100vh] h-[400vh]"
       >
         <SkritiObok />
       </motion.div>
