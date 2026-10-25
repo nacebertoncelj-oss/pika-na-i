@@ -167,7 +167,13 @@ export const mnenja = {
   },
 }
 
-export type Vprasanje = { vprasanje: string; odgovor: string[] | null; koraki?: { naslov: string; koraki: string[] }[] }
+export type Vprasanje = {
+  vprasanje: string
+  odgovor: string[] | null
+  koraki?: { naslov: string; koraki: string[] }[]
+  /** Povezava pod odgovorom, kadar je pravi odgovor na drugi strani. */
+  povezava?: { href: string; besedilo: string }
+}
 
 export const vprasanja: Vprasanje[] = [
   {
@@ -224,7 +230,8 @@ export const vprasanja: Vprasanje[] = [
   },
   {
     vprasanje: 'Kako do vas in kje parkiram?',
-    odgovor: null,
+    odgovor: ['Studio je na Smledniški cesti 69 v Kranju. Parkirišči, pot do vhoda in navigacijo najdete na strani Kako do nas.'],
+    povezava: { href: '/kako-do-nas', besedilo: 'Kako do nas' },
   },
 ]
 

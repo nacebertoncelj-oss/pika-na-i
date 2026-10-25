@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 
 import { GlavaStrani } from '@/components/ui/GlavaStrani'
-import { Gumb } from '@/components/ui/Gumb'
+import { Gumb, Puscica } from '@/components/ui/Gumb'
 import { Harmonika, type Vrstica } from '@/components/ui/Harmonika'
 import { Manjka } from '@/components/ui/Manjka'
 import { Razkrij } from '@/components/ui/Razkrij'
@@ -37,6 +38,16 @@ export default function VprasanjaPage() {
     vsebina: (
       <div className="space-y-4">
         {v.odgovor?.map((odstavek, i) => <p key={i}>{odstavek}</p>)}
+
+        {v.povezava && (
+          <Link
+            href={v.povezava.href}
+            className="group inline-flex items-center gap-2 text-besedilo underline decoration-travertin underline-offset-4 transition-colors hover:decoration-rjava"
+          >
+            {v.povezava.besedilo}
+            <Puscica className="size-3.5" />
+          </Link>
+        )}
 
         {v.koraki && (
           <div className="grid gap-8 sm:grid-cols-2">
