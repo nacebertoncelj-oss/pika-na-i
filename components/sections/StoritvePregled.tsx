@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { Puscica } from '@/components/ui/Gumb'
 import { Razkrij } from '@/components/ui/Razkrij'
 import { GlavaSekcije, Sekcija, Vsebnik } from '@/components/ui/Sekcija'
+import { NadomestnaSlika } from '@/components/ui/NadomestnaSlika'
 import { SlikaUmirjena } from '@/components/ui/SlikaUmirjena'
 import { cenaEur, skupine } from '@/lib/storitve'
 
@@ -29,7 +30,7 @@ export function StoritvePregled() {
                   {/* Fotografije iz Lime so ležeče 3:2. Pokončni okvir jim je odrezal skoraj polovico
                       širine in ostanek močno povečal; 4:3 je skoraj njihov izvirni kader. */}
                   <div className="relative aspect-4/3 overflow-hidden bg-pesek">
-                    {skupina.slika && (
+                    {skupina.slika ? (
                       <SlikaUmirjena
                         src={skupina.slika}
                         alt=""
@@ -38,6 +39,8 @@ export function StoritvePregled() {
                         className="group-hover:scale-105"
                         style={{ objectPosition: skupina.slikaPolozaj }}
                       />
+                    ) : (
+                      <NadomestnaSlika />
                     )}
                     <span className="absolute bottom-3 left-3 rounded-full bg-krem/90 px-3 py-1 text-drobno tabular-nums text-besedilo/80 backdrop-blur">
                       od {cenaEur(skupina.odCene)}

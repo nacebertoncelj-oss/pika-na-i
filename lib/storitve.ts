@@ -73,8 +73,8 @@ const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string;
     ime: 'Depilacija',
     slug: 'depilacija',
     povzetek: 'Celo telo, topel ali filmski vosek, ugodnejši paketi.',
-    // Nobena od 22 storitev depilacije nima fotografije v Lime, zato ima skupina svojo.
-    slika: '/fotke/skupine/depilacija.jpg',
+    // Pikina želja: depilacija brez fotografij — kartica dobi nadomestno ploščico, vrstice so brez slik.
+    brezSlik: true,
   },
   {
     ime: 'Paketi',
