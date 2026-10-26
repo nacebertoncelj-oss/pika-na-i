@@ -101,8 +101,10 @@ export function MobilniMeni({ odprt }: { odprt: boolean }) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.3 }}
-          className="fixed inset-0 z-40 overflow-y-auto bg-krem px-6 pb-[max(2.5rem,env(safe-area-inset-bottom))] pt-24 lg:hidden"
+          transition={{ duration: mirno ? 0 : 0.3 }}
+          // `transform-gpu`: meni ostane na svoji plasti tudi po koncu prehoda, sicer WebKit na
+          // iPhonu ob odstranitvi plasti za en okvir pokaže stran pod njim (utrip).
+          className="fixed inset-0 z-40 transform-gpu overflow-y-auto bg-krem px-6 pb-[max(2.5rem,env(safe-area-inset-bottom))] pt-24 lg:hidden"
         >
           <ul className="flex flex-col">
             {povezave.map(({ naslov, pot: cilj }, i) => (

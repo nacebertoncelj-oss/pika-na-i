@@ -95,7 +95,7 @@ export const ekipa = [
   },
   {
     ime: 'Urška',
-    vloga: 'Estetska in medicinska pedikura',
+    vloga: 'Estetska in zahtevna pedikura',
     /**
      * Osnutek — sestavljen iz briefa in opisov storitev na Lime bookingu.
      * Pred objavo naj ga Urška oziroma Pika potrdi ali popravi.
