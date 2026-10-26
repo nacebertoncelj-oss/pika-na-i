@@ -94,13 +94,10 @@ export function StoritvePregled() {
   )
 }
 
-/** Slovenska dvojina: 1 storitev, 2 storitvi, 3–4 storitve, 5+ storitev. */
+/** 1 storitev, 2 storitvi, 3–4 storitve, 5 in več storitev (tudi 22 storitev, po Pikini želji). */
 function sklonStoritev(n: number) {
-  const stotine = n % 100
-  if (stotine >= 11 && stotine <= 14) return 'storitev'
-  const enice = n % 10
-  if (enice === 1) return 'storitev'
-  if (enice === 2) return 'storitvi'
-  if (enice === 3 || enice === 4) return 'storitve'
+  if (n === 1) return 'storitev'
+  if (n === 2) return 'storitvi'
+  if (n === 3 || n === 4) return 'storitve'
   return 'storitev'
 }

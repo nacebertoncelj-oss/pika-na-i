@@ -36,7 +36,6 @@ export default async function SkupinaPage({ params }: Lastnosti) {
   return (
     <>
       <GlavaStrani
-        nadnaslov="Storitve"
         naslov={skupina.ime}
         uvod={skupina.povzetek}
         otrok={

@@ -77,7 +77,6 @@ export default function VprasanjaPage() {
   return (
     <>
       <GlavaStrani
-        nadnaslov="Pomoč"
         naslov="Pogosta vprašanja"
         uvod="Če odgovora ni med spodnjimi, nas pokličite ali pišite na Instagram — odgovorimo hitro."
       />

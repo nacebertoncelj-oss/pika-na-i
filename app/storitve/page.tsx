@@ -17,7 +17,6 @@ export default function StoritvePage() {
   return (
     <>
       <GlavaStrani
-        nadnaslov="Storitve"
         naslov="Cenik"
         uvod={`${katalog.length} storitev na enem mestu. Poiščite jih po imenu ali filtrirajte po skupini, trajanju in ceni — termin rezervirate s klikom.`}
       />

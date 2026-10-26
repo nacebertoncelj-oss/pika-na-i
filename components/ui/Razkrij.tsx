@@ -20,7 +20,16 @@ export function Razkrij({
 }) {
   const mirno = useReducedMotion()
 
-  if (mirno) return <div className={className}>{children}</div>
+  // Strežnik vedno pošlje `opacity:0`. Pri zmanjšanem gibanju mora `animate` ob priklopu
+  // ta stil prepisati; navaden div ali `whileInView` z `initial={false}` ga pustita in
+  // vsebina ostane skrita (iPhone z vklopljenim Reduce Motion).
+  if (mirno) {
+    return (
+      <motion.div className={className} initial={false} animate={{ opacity: 1, y: 0 }}>
+        {children}
+      </motion.div>
+    )
+  }
 
   return (
     <motion.div

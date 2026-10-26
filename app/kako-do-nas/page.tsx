@@ -19,10 +19,11 @@ export default function KakoDoNasPage() {
   return (
     <>
       <GlavaStrani
-        nadnaslov={kakoDoNas.nadnaslov}
         naslov={kakoDoNas.naslov}
         uvod={`${studio.naslov}, ${studio.posta}. ${kakoDoNas.hoja}`}
         otrok={
+          <>
+          <p className="nadnaslov mb-5">Z navigacijo</p>
           <div className="flex flex-wrap gap-3">
             {/*
               Zemljevida namenoma ne vdelamo. Vdelan okvir naloži Googlove piškotke in s tem
@@ -36,56 +37,9 @@ export default function KakoDoNasPage() {
               Navigacija do studia
             </Gumb>
           </div>
+          </>
         }
       />
-
-      <Sekcija tesno>
-        <Vsebnik>
-          <Zastor>
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
-            <Razkrij>
-              {/* Na širokem zaslonu je slika visoka toliko kot besedilo ob njej; izrez ohrani obok, nišo in mizo. */}
-              <FotografijaZOznako {...kakoDoNas.glavna} razmerje="aspect-4/3 lg:aspect-auto lg:h-full" pozicija="50% 52%" />
-            </Razkrij>
-
-            <Razkrij zamik={0.1}>
-              <div className="space-y-8">
-                <Blok naslov="Naslov">
-                  <address className="text-uvod not-italic leading-relaxed">
-                    {studio.polnoIme}
-                    <br />
-                    {studio.naslov}
-                    <br />
-                    {studio.posta}
-                  </address>
-                </Blok>
-
-                <Blok naslov="Parkiranje">
-                  {kakoDoNas.parkiranje ? (
-                    <p className="text-telo leading-relaxed text-tiho">{kakoDoNas.parkiranje}</p>
-                  ) : (
-                    <Manjka kaj="kje se parkira, brezplačno ali plačljivo, koliko mest, omejitve" />
-                  )}
-                  <p className="mt-3 text-telo leading-relaxed text-tiho">{kakoDoNas.hoja}</p>
-                </Blok>
-
-                <Blok naslov="Naročanje">
-                  <p className="text-telo leading-relaxed text-tiho">{studio.poDogovoru}</p>
-                  <div className="mt-4 flex flex-wrap gap-3">
-                    <Gumb href={studio.lime} target="_blank" rel="noopener" puscica>
-                      Rezerviraj
-                    </Gumb>
-                    <Gumb href={`tel:${studio.telefonKlic}`} videz="obrobljeni">
-                      {studio.telefon}
-                    </Gumb>
-                  </div>
-                </Blok>
-              </div>
-            </Razkrij>
-          </div>
-          </Zastor>
-        </Vsebnik>
-      </Sekcija>
 
       {/* Pot po korakih, za tiste, ki ne uporabljajo navigacije. */}
       <Sekcija podlaga="topla" tesno>
@@ -121,6 +75,53 @@ export default function KakoDoNasPage() {
                 </Razkrij>
               ))}
             </ol>
+          </Zastor>
+        </Vsebnik>
+      </Sekcija>
+
+      <Sekcija tesno>
+        <Vsebnik>
+          <Zastor>
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
+            <Razkrij>
+              {/* Na širokem zaslonu je slika visoka toliko kot besedilo ob njej; izrez ohrani obok, nišo in mizo. */}
+              <FotografijaZOznako {...kakoDoNas.glavna} razmerje="aspect-4/3 lg:aspect-auto lg:h-full" pozicija="50% 52%" />
+            </Razkrij>
+
+            <Razkrij zamik={0.1}>
+              <div className="space-y-8">
+                <Blok naslov="Naslov">
+                  <address className="text-uvod not-italic leading-relaxed">
+                    {studio.polnoIme}
+                    <br />
+                    {studio.naslov}
+                    <br />
+                    {studio.posta}
+                  </address>
+                </Blok>
+
+                <Blok naslov="Parkiranje">
+                  {kakoDoNas.parkiranje ? (
+                    <p className="text-telo leading-relaxed text-tiho">{kakoDoNas.parkiranje}</p>
+                  ) : (
+                    <Manjka kaj="kje se parkira, brezplačno ali plačljivo, koliko mest, omejitve" />
+                  )}
+                </Blok>
+
+                <Blok naslov="Naročanje">
+                  <p className="text-telo leading-relaxed text-tiho">{studio.poDogovoru}</p>
+                  <div className="mt-4 flex flex-wrap gap-3">
+                    <Gumb href={studio.lime} target="_blank" rel="noopener" puscica>
+                      Rezerviraj
+                    </Gumb>
+                    <Gumb href={`tel:${studio.telefonKlic}`} videz="obrobljeni">
+                      {studio.telefon}
+                    </Gumb>
+                  </div>
+                </Blok>
+              </div>
+            </Razkrij>
+          </div>
           </Zastor>
         </Vsebnik>
       </Sekcija>

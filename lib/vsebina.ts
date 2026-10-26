@@ -127,7 +127,7 @@ export const bon = {
   nadnaslov: 'Darilni bon',
   naslov: 'Včasih je najlepše darilo trenutek zase.',
   besedilo: [
-    'Izbirate lahko med posamezno storitvijo ali poljubnim zneskom. Bon prevzamete osebno v studiu.',
+    'Izbirate lahko med posamezno storitvijo ali poljubnim zneskom.',
   ],
   slika: '/fotke/studio/studio-56.jpg',
 }
@@ -236,7 +236,6 @@ export const vprasanja: Vprasanje[] = [
 ]
 
 export const kakoDoNas = {
-  nadnaslov: 'Kako do nas',
   naslov: 'Najdete nas v Kranju.',
 
   /** Koordinate iz Pikinih pinov. Iz njih gradimo povezave za navigacijo. */
@@ -247,7 +246,7 @@ export const kakoDoNas = {
   hoja: 'Od parkirišča je do studia približno 230 m, kake tri minute hoje.',
 
   parkiranje:
-    'Na zračnem posnetku sta označeni dve parkirišči, kjer lahko pustite avto. Izberite tisto, ki vam je bližje.' as
+    'Na zračnem posnetku zgoraj sta označeni dve parkirišči, kjer lahko pustite avto. Izberite tisto, ki vam je bližje.' as
       | string
       | null,
   pot: [
