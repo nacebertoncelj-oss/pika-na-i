@@ -30,7 +30,8 @@ export type Skupina = {
 const PRESLIKAVA_SKUPIN: Record<string, string> = {
   'Glow paketi✨': 'Paketi',
   'Permanentni makeup': 'Permanentni make-up',
-  'Spa tretmaji': 'Manikura', // ena sama storitev, dobesedna kopija Spa manikure
+  // 'Spa tretmaji' namenoma ni preslikana: vsebuje le kopiji Spa manikure in Spa pedikure,
+  // ki sta že v svojih skupinah.
 }
 
 /**

@@ -1,7 +1,7 @@
 {
   "vir": "https://form.lime-booking.com/sl/pikanaistudio/service",
-  "zajeto": "2026-10-26T19:26:34.408Z",
-  "stevilo": 59,
+  "zajeto": "2026-11-03T16:27:41.796Z",
+  "stevilo": 57,
   "storitve": [
     {
       "id": 80152,
@@ -60,7 +60,7 @@
       "ime": "Biab manikura",
       "skupina": "Manikura",
       "minute": 75,
-      "cena": 35,
+      "cena": 40,
       "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37605_2_9d805373.jpeg",
       "opis": [
         "Vključuje urejanje obnohtne kožice, oblikovanje naravnih nohtov in lakiranje s BIAB. Krepi naravne nohte in je odličen za vse, ki vam je permanentno lakiranje premalo"
@@ -103,7 +103,7 @@
     },
     {
       "id": 37584,
-      "ime": "Popravilo nohta",
+      "ime": "Popravilo nohta BIAB",
       "skupina": "Manikura",
       "minute": 15,
       "cena": 5,
@@ -120,6 +120,15 @@
       "opis": [
         "nežno in obstojno 4-6 tednov, poudarjanje naravnih trepalnic za izrazitejši pogled brez vsakodnevnega nanašanja maskare. Trepalnice so videti temnejše, lepše definirane in bolj poudarjene."
       ]
+    },
+    {
+      "id": 192356,
+      "ime": "Popravilo nohta GEL",
+      "skupina": "Manikura",
+      "minute": 15,
+      "cena": 8,
+      "slika": null,
+      "opis": []
     },
     {
       "id": 80150,
@@ -202,30 +211,6 @@
       ]
     },
     {
-      "id": 37588,
-      "ime": "Klasična pedikura + gelish lakiranje",
-      "skupina": "Pedikura",
-      "minute": 90,
-      "cena": 50,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37588_1_b47959a1.jpeg",
-      "opis": [
-        "Klasična pedikura z permanentnim lakiranjem – popolno razvajanje za vaše noge ✨",
-        "Privoščite si popolno sprostitev! Vaša stopala bodo deležna zeliščne kopeli za pomiritev in mehčanje kože, natančnega pregleda, krajšanja in oblikovanja nohtov ter odstranitve trde kože. Nego zaključimo s pilingom, prijetno masažo in permanentnim lakiranjem nohtov, ki zagotovi dolgotrajen sijoč videz. Rezultat so mehka, urejena in popolnoma negovana stopala – pripravljena, da zasijejo vsak dan ali ob posebnih priložnostih."
-      ]
-    },
-    {
-      "id": 117064,
-      "ime": "Klasična pedikura + biab lakiranje",
-      "skupina": "Pedikura",
-      "minute": 90,
-      "cena": 55,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_117064_2_64fa3bdb.jpeg",
-      "opis": [
-        "Klasična pedikura z permanentnim lakiranjem – popolno razvajanje za vaše noge ✨",
-        "Privoščite si popolno sprostitev! Vaša stopala bodo deležna zeliščne kopeli za pomiritev in mehčanje kože, natančnega pregleda, krajšanja in oblikovanja nohtov ter odstranitve trde kože. Nego zaključimo s pilingom, prijetno masažo in permanentnim lakiranjem nohtov, ki zagotovi dolgotrajen sijoč videz. Rezultat so mehka, urejena in popolnoma negovana stopala – pripravljena, da zasijejo vsak dan ali ob posebnih priložnostih."
-      ]
-    },
-    {
       "id": 171918,
       "ime": "Suha pedikura",
       "skupina": "Pedikura",
@@ -237,30 +222,8 @@
       ]
     },
     {
-      "id": 37589,
-      "ime": "Suha pedikura + gelish lakiranje",
-      "skupina": "Pedikura",
-      "minute": 75,
-      "cena": 35,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37589_1_1b9ed304.jpeg",
-      "opis": [
-        "Vključuje krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov, obnohtne kože + Pemanentno lakiranje nohtov pod UV lučko"
-      ]
-    },
-    {
-      "id": 117065,
-      "ime": "Suha pedikura + biab lakiranje",
-      "skupina": "Pedikura",
-      "minute": 75,
-      "cena": 40,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_117065_1_ce8887f2.jpeg",
-      "opis": [
-        "Vključuje krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov, obnohtne kože + biab lakiranje nohtov pod UV lučko"
-      ]
-    },
-    {
       "id": 171708,
-      "ime": "Spa pedikura",
+      "ime": "Spa pedikura - Pika na i",
       "skupina": "Pedikura",
       "minute": 40,
       "cena": 30,
@@ -276,7 +239,7 @@
       "skupina": "Pedikura",
       "minute": 120,
       "cena": 50,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_69361_1_581cc977.jpeg",
+      "slika": null,
       "opis": [
         "Medicinska pedikura – strokovna nega za zdrava in urejena stopala ✨",
         "Privoščite svojim stopalom profesionalno nego, ki rešuje vraščene nohte, kurja očesa, otiščance, razpoke, bradavice in težave z glivicami. Po potrebi vključujemo tudi protetiko nohta za popolno obnovo. Rezultat so mehka, urejena in predvsem zdrava stopala, ki vas bodo spet razveseljevala vsak dan."
@@ -296,7 +259,7 @@
     },
     {
       "id": 85160,
-      "ime": "Posamezna sanacija kurjega očesa",
+      "ime": "sanacija kurjega očesa",
       "skupina": "Pedikura",
       "minute": 10,
       "cena": 10,
@@ -314,28 +277,6 @@
         "Nameščanje sponke je postopek, namenjen sanaciji vraščenega nohta in usmerjanju njegove nadaljnje rasti.",
         "Sponko namestimo na noht tako, da z nežnim in postopnim delovanjem pomaga dvigniti robove nohta ter jih usmeriti v pravilnejšo smer rasti. Namen postopka je zmanjšati pritisk na obnohtno kožo, izboljšati obliko nohta in omogočiti, da noht postopoma pravilno izraste.",
         "Postopek je individualno prilagojen stanju in obliki nohta, za doseganje optimalnega rezultata pa je lahko potrebnih več zaporednih namestitev."
-      ]
-    },
-    {
-      "id": 37590,
-      "ime": "Odstran. laka + suha pedikura",
-      "skupina": "Pedikura",
-      "minute": 45,
-      "cena": 20,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37590_1_61ec14dc.jpeg",
-      "opis": [
-        "Vključuje odstranjevanje permanentnega laka + krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov in obnohtne kože."
-      ]
-    },
-    {
-      "id": 37591,
-      "ime": "Odstran. laka + klasična spa pedikura",
-      "skupina": "Pedikura",
-      "minute": 60,
-      "cena": 35,
-      "slika": "https://d2lscwgl009oep.cloudfront.net/3382/SERVICE_37591_1_74d19f44.jpeg",
-      "opis": [
-        "Vključuje odstranjevanje permanentega laka + Klasična pedikura - namakanje nog v zeliščni kopeli, pregled stopal, krajšanje in oblikovanje nohtov, čiščenje obnohtnih kanalov, odstranjevanje trde kože, ter nego nohtov in stopal ( piling, masaža)."
       ]
     },
     {
@@ -404,6 +345,15 @@
       "opis": []
     },
     {
+      "id": 192503,
+      "ime": "Gelish lakiranje",
+      "skupina": "Pedikura",
+      "minute": 30,
+      "cena": 25,
+      "slika": null,
+      "opis": []
+    },
+    {
       "id": 114677,
       "ime": "Depilacija podlahti",
       "skupina": "Depilacija",
@@ -413,11 +363,29 @@
       "opis": []
     },
     {
+      "id": 192504,
+      "ime": "Biab lakiranje",
+      "skupina": "Pedikura",
+      "minute": 30,
+      "cena": 30,
+      "slika": null,
+      "opis": []
+    },
+    {
       "id": 114678,
       "ime": "Depilacija pazduhe",
       "skupina": "Depilacija",
       "minute": 20,
       "cena": 10,
+      "slika": null,
+      "opis": []
+    },
+    {
+      "id": 192506,
+      "ime": "Odstranjevanje gelisha",
+      "skupina": "Pedikura",
+      "minute": 10,
+      "cena": 5,
       "slika": null,
       "opis": []
     },
