@@ -43,10 +43,11 @@ export function useDrsenje(meniOdprt: boolean) {
 export function useMeni() {
   const [meniOdprt, nastaviMeni] = useState(false)
   const pot = usePathname()
-
-  useEffect(() => {
+  const [prejsnjaPot, nastaviPrejsnjoPot] = useState(pot)
+  if (pot !== prejsnjaPot) {
+    nastaviPrejsnjoPot(pot)
     nastaviMeni(false)
-  }, [pot])
+  }
 
   useEffect(() => {
     document.body.style.overflow = meniOdprt ? 'hidden' : ''

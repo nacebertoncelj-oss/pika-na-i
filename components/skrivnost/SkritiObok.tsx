@@ -1,7 +1,7 @@
 'use client'
 
 import { AnimatePresence, animate, motion, useMotionValue, useReducedMotion, useTransform } from 'motion/react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { createPortal } from 'react-dom'
 
 import { skrivnost } from '@/lib/vsebina'
@@ -78,11 +78,10 @@ function vLoku(o: Okvir, px: number, py: number) {
 
 export function SkritiObok() {
   const oznaka = useRef<HTMLDivElement>(null)
-  const [pripravljen, nastaviPripravljeno] = useState(false)
+  // Portal šele na odjemalcu (na strežniku in ob hidraciji false).
+  const pripravljen = useSyncExternalStore(() => () => {}, () => true, () => false)
   const [drzanje, nastaviDrzanje] = useState<Okvir | null>(null)
   const [zacetek, nastaviZacetek] = useState<Okvir | null>(null)
-
-  useEffect(() => nastaviPripravljeno(true), [])
 
   // Fotografijo naložimo vnaprej, da ob sprožitvi ni praznega okna.
   useEffect(() => {
@@ -189,13 +188,17 @@ function ZlatoDrzanje({ okvir }: { okvir: Okvir }) {
 function Razodetje({ zacetek, zapri }: { zacetek: Okvir; zapri: () => void }) {
   const mirno = useReducedMotion()
   const [velikost, nastaviVelikost] = useState(() => ({ W: window.innerWidth, H: window.innerHeight }))
-  const [faza, nastaviFazo] = useState<Faza>('obok')
+  const [animiranaFaza, nastaviFazo] = useState<Faza>('obok')
+  // Ob zmanjšanem gibanju gremo naravnost na besedilo.
+  const faza: Faza = mirno ? 'besedilo' : animiranaFaza
   const p = useMotionValue(0)
 
   const cilj = ciljniOkvir(velikost.W, velikost.H)
   // Geometrija v ref-u, da jo pretvorbe napredka berejo vedno svežo (tudi po spremembi velikosti).
   const geo = useRef({ zacetek, cilj, ...velikost })
-  geo.current = { zacetek, cilj, ...velikost }
+  useLayoutEffect(() => {
+    geo.current = { zacetek, cilj, ...velikost }
+  })
 
   /** Okvir loka ob napredku t: zraste do oboka, obstane, nato se razpre čez zaslon. */
   const okvir = (t: number): Okvir => {
@@ -221,7 +224,6 @@ function Razodetje({ zacetek, zapri }: { zacetek: Okvir; zapri: () => void }) {
     document.body.style.overflow = 'hidden'
     if (mirno) {
       p.jump(KORAKI)
-      nastaviFazo('besedilo')
       return () => {
         document.body.style.overflow = ''
       }
