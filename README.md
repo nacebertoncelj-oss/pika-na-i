@@ -12,7 +12,7 @@ A five-page site in Slovenian, built to get visitors to book an appointment:
 
 - **Domov** (home): hero, why Pika na i, services overview, team, studio gallery, gift voucher
 - **Storitve** (services): service groups, each with its own price list page
-- **O nas** (about), **Kako do nas** (directions, parking, opening hours), **Pogosta vprašanja** (FAQ)
+- **O nas** (about), **Kako do nas** (directions, parking; by appointment only), **Pogosta vprašanja** (FAQ)
 
 Every booking button leads to the studio's existing booking system, [Lime](https://form.lime-booking.com/sl/pikanaistudio/service).
 
