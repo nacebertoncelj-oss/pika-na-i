@@ -17,9 +17,8 @@ const prehod = { duration: 0.9, ease: [0.16, 1, 0.3, 1] as const }
  * in se sme tudi stisniti (`min-h-0`), da na nizkem telefonu ne potisne heroja čez rob;
  * `max-h` poskrbi, da na velikem monitorju ne zraste čez mero.
  *
- * Pod naslovom je en sam gumb. Drugi poziv (»Kako do nas«) se je s podnaslovom in
- * gumbom tepel za prostor na 15-palčnem zaslonu, zato je zdaj naslovni čip v desnem
- * spodnjem kotu — tam, kjer bi človek iskal »kje ste«, in ne v nadaljevanju stavka.
+ * Pod naslovom sta dva gumba (»Rezerviraj termin« in »Kako do nas«). Na širših zaslonih
+ * je v desnem spodnjem kotu še čip z naslovom studia — tam, kjer bi človek iskal »kje ste«.
  */
 export function Hero() {
   const mirno = useReducedMotion()
@@ -85,7 +84,7 @@ export function Hero() {
         <PasFotografij />
       </motion.div>
 
-      {/* Drugi poziv: kje smo. Čip v kotu pod pasom, ne tretji element pod naslovom. */}
+      {/* Kje smo: čip z naslovom v kotu pod pasom. */}
       <motion.div
         initial={mirno ? false : { opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}

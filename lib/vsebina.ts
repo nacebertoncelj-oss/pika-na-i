@@ -262,10 +262,10 @@ export const kakoDoNas = {
     oznaka: null,
   },
 
-  /** Zračni posnetek z obema parkiriščema in smerjo do salona; oznake so vrisane v sliko. */
+  /** Zračni posnetek z obema parkiriščema in smerjo do studia; oznake so vrisane v sliko. */
   zemljevid: {
     src: '/fotke/pot/parkirisca-zrak.jpg',
-    alt: 'Zračni posnetek okolice studia z označenima parkiriščema in smerjo do Pikinega salona',
+    alt: 'Zračni posnetek okolice studia z označenima parkiriščema in smerjo do Pikinega studia',
     oznaka: null,
   },
 

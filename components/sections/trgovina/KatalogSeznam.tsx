@@ -20,8 +20,8 @@ import {
  * Katalog storitev — seznam s filtri.
  *
  * Kot trgovina s stranskim stolpcem: levo filtri (več skupin hkrati, trajanje, najvišja
- * cena), desno gost seznam vrstic s sličico, ceno in gumbom. Na telefonu se filtri
- * zložijo v gumb nad seznamom.
+ * cena), desno gost seznam vrstic s sličico, ceno in gumbom. Na telefonu stranskega
+ * stolpca ni: nad seznamom so iskanje in čipi skupin.
  */
 export function KatalogSeznam({ katalog, skupine }: { katalog: KatalogVnos[]; skupine: Skupina[] }) {
   // `?skupina=obrvi` (kartice na domači strani) odpre katalog z že obkljukano skupino.

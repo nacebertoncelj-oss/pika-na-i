@@ -8,7 +8,7 @@ import { studio } from '@/lib/vsebina'
 
 import { RAZVRSTITVE, type Razvrstitev } from './skupno'
 
-/* Drobni gradniki, ki jih uporabljata obe različici kataloga. */
+/* Drobni gradniki kataloga. */
 
 export function Iskalnik({
   vrednost,
@@ -126,7 +126,7 @@ export function GumbRezerviraj({
   )
 }
 
-/** Razprt opis storitve — enak v obeh različicah. */
+/** Razprt opis storitve. */
 export function OpisStoritve({ storitev, odprt }: { storitev: KatalogVnos; odprt: boolean }) {
   const mirno = useReducedMotion()
   return (

@@ -12,7 +12,6 @@ import { GumbMenija, MobilniMeni, jeAktivna, povezave, useDrsenje, useMeni } fro
 /**
  * Navigacija »Otok«: trije ločeni plavajoči elementi. Logotip v svetli kapsuli levo, temna kapsula
  * s povezavami na sredini (aktivna dobi svetlo ploščico, ki drsi), zlat gumb desno.
- * Ker je gumb za rezervacijo že v kotu, hero ne rabi drugega para gumbov.
  */
 export function Navigacija() {
   const { meniOdprt, nastaviMeni, pot } = useMeni()

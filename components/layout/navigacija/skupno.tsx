@@ -22,7 +22,7 @@ export function jeAktivna(pot: string, cilj: string) {
 }
 
 /**
- * Skupno vedenje vseh navigacij: po 24 px drsenja se »pritrdi« (dobi podlago),
+ * Vedenje navigacije: po 24 px drsenja se »pritrdi« (dobi podlago),
  * navzdol se skrije, navzgor takoj vrne — palec je takrat na poti do navigacije.
  */
 export function useDrsenje(meniOdprt: boolean) {

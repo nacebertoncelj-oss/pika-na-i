@@ -7,7 +7,7 @@ const statično = process.env.STATIC_EXPORT === '1'
 const nextConfig: NextConfig = {
   ...(statično ? { output: 'export' as const, trailingSlash: true, distDir: '.next-export' } : {}),
   images: { formats: ['image/avif', 'image/webp'], unoptimized: statično },
-  // Razvojni znak Next.js gre desno, ker je levo spodaj preklopnik različic.
+  // Razvojni znak Next.js je desno spodaj.
   devIndicators: { position: 'bottom-right' },
 }
 
