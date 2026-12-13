@@ -8,6 +8,7 @@ fotografije/izvirniki
 Reference photos
 tsconfig.tsbuildinfo
 .netlify
+.claude/checks-*
 
 # statični izvoz za Netlify drag and drop
 /netlify-drop
