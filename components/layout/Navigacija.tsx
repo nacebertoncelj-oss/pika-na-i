@@ -14,7 +14,7 @@ import { GumbMenija, MobilniMeni, jeAktivna, povezave, useDrsenje, useMeni } fro
  * s povezavami na sredini (aktivna dobi svetlo ploščico, ki drsi), zlat gumb desno.
  */
 export function Navigacija() {
-  const { meniOdprt, nastaviMeni, pot } = useMeni()
+  const { meniOdprt, nastaviMeni, pot, gumb } = useMeni()
   const { pritrjena, skrita } = useDrsenje(meniOdprt)
   const mirno = useReducedMotion()
 
@@ -74,6 +74,7 @@ export function Navigacija() {
           </Link>
 
           <GumbMenija
+            ref={gumb}
             odprt={meniOdprt}
             onClick={() => nastaviMeni((v) => !v)}
             className={`${kapsula} lg:hidden`}
@@ -81,7 +82,7 @@ export function Navigacija() {
         </nav>
       </motion.header>
 
-      <MobilniMeni odprt={meniOdprt} />
+      <MobilniMeni odprt={meniOdprt} pot={pot} />
     </>
   )
 }

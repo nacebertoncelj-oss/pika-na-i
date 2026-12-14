@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll } from 'motion/react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState, type Ref } from 'react'
 
 import { Gumb } from '@/components/ui/Gumb'
 import { studio } from '@/lib/vsebina'
@@ -39,9 +39,14 @@ export function useDrsenje(meniOdprt: boolean) {
   return { pritrjena, skrita }
 }
 
-/** Meni se zapre ob menjavi strani in zaklene drsenje, dokler je odprt. */
+/**
+ * Meni se zapre ob menjavi strani, s tipko Escape in ko zaslon postane širok. Dokler je odprt,
+ * zaklene drsenje, vsebina pod njim ni dosegljiva s tipkovnico, fokus pa gre v meni in ob
+ * zaprtju z Escape nazaj na gumb.
+ */
 export function useMeni() {
   const [meniOdprt, nastaviMeni] = useState(false)
+  const gumb = useRef<HTMLButtonElement>(null)
   const pot = usePathname()
   const [prejsnjaPot, nastaviPrejsnjoPot] = useState(pot)
   if (pot !== prejsnjaPot) {
@@ -58,19 +63,51 @@ export function useMeni() {
 
   useEffect(() => {
     if (!meniOdprt) return
+
+    const ozadje = document.querySelectorAll<HTMLElement>('main, footer, a[href="#vsebina"]')
+    ozadje.forEach((el) => {
+      el.inert = true
+    })
+    document.querySelector<HTMLElement>('#mobilni-meni a')?.focus()
+
     const naTipko = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') nastaviMeni(false)
+      if (e.key !== 'Escape') return
+      nastaviMeni(false)
+      gumb.current?.focus()
+    }
+    // Na širokem zaslonu menija ni (`lg:hidden`); brez tega bi stran pod njim ostala zaklenjena.
+    const siroko = window.matchMedia('(min-width: 64rem)')
+    const naSirino = () => {
+      if (siroko.matches) nastaviMeni(false)
     }
     window.addEventListener('keydown', naTipko)
-    return () => window.removeEventListener('keydown', naTipko)
+    siroko.addEventListener('change', naSirino)
+    return () => {
+      ozadje.forEach((el) => {
+        el.inert = false
+      })
+      window.removeEventListener('keydown', naTipko)
+      siroko.removeEventListener('change', naSirino)
+    }
   }, [meniOdprt])
 
-  return { meniOdprt, nastaviMeni, pot }
+  return { meniOdprt, nastaviMeni, pot, gumb }
 }
 
-export function GumbMenija({ odprt, onClick, className = '' }: { odprt: boolean; onClick: () => void; className?: string }) {
+export function GumbMenija({
+  odprt,
+  onClick,
+  ref,
+  className = '',
+}: {
+  odprt: boolean
+  onClick: () => void
+  ref: Ref<HTMLButtonElement>
+  className?: string
+}) {
   return (
     <button
+      ref={ref}
       type="button"
       onClick={onClick}
       aria-expanded={odprt}
@@ -91,14 +128,15 @@ export function GumbMenija({ odprt, onClick, className = '' }: { odprt: boolean;
 }
 
 /** Celozaslonski meni za ozke zaslone. */
-export function MobilniMeni({ odprt }: { odprt: boolean }) {
+export function MobilniMeni({ odprt, pot }: { odprt: boolean; pot: string }) {
   const mirno = useReducedMotion()
 
   return (
     <AnimatePresence>
       {odprt && (
-        <motion.div
+        <motion.nav
           id="mobilni-meni"
+          aria-label="Meni"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -116,7 +154,11 @@ export function MobilniMeni({ odprt }: { odprt: boolean }) {
                 transition={{ delay: 0.06 + i * 0.05, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="border-b border-travertin/40"
               >
-                <Link href={cilj} className="block py-5 font-naslov text-3xl font-naslovna">
+                <Link
+                  href={cilj}
+                  aria-current={jeAktivna(pot, cilj) ? 'page' : undefined}
+                  className="block py-5 font-naslov text-3xl font-naslovna"
+                >
                   {naslov}
                 </Link>
               </motion.li>
@@ -131,7 +173,7 @@ export function MobilniMeni({ odprt }: { odprt: boolean }) {
               {studio.telefon}
             </Gumb>
           </div>
-        </motion.div>
+        </motion.nav>
       )}
     </AnimatePresence>
   )

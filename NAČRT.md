@@ -52,7 +52,7 @@ Sledi noga, ki je skupna vsem stranem.
 - Ob izpisu se iz imen in opisov odstranijo emoji, »salon« se v opisih v vseh sklonih zamenja s »studio«. Znotraj skupine so storitve razvrščene po ceni navzdol.
 - Fotografija kartice skupine: Pedikura `studio/studio-42.jpg`, Paketi `skupine/paketi.jpg`, Depilacija nima fotografije in kaže `NadomestnaSlika` (pesek, lok in zlata pika). Ostale skupine vzamejo prvo storitev s fotografijo. Pri Pedikuri in Depilaciji vrstice storitev nimajo sličic; v kodi je zapisano, da je to Pikina želja.
 - Katalog `/storitve`: iskanje brez strešic, filtri po skupinah (več hkrati), trajanju (do 30 min, 30–60 min, nad 1 uro) in najvišji ceni (drsnik), razvrščanje (Priporočeno, cena gor, cena dol, trajanje). Na širokem zaslonu so filtri v levem stolpcu, na telefonu so nad seznamom iskanje in čipi skupin. Vrstica ima sličico (lastno ali, zbledelo, sliko skupine), ime, trajanje, ceno, opis, ki se razpre na klik, in gumb `Rezerviraj`.
-- Gumb `Rezerviraj` v katalogu vodi neposredno na posamezno storitev v Lime: `<lime>?service=<id>` (`lib/storitve.ts:170–175`, preverjeno v živo 27. 9. 2026, ni dokumentirano). Vsi drugi gumbi za rezervacijo vodijo na splošno naročanje (`studio.lime`).
+- Gumb `Rezerviraj` v katalogu vodi neposredno na posamezno storitev v Lime: `<lime>?service=<id>` (`lib/storitve.ts:162–167`, preverjeno v živo 27. 9. 2026, ni dokumentirano). Vsi drugi gumbi za rezervacijo vodijo na splošno naročanje (`studio.lime`).
 - Podstrani `/storitve/<skupina>` uporabljajo `CenikSkupine`: ime, trajanje in cena so vedno vidni, opis se razpre na klik, kjer obstaja.
 
 ### Kontakt in lokacija (`lib/vsebina.ts`)
@@ -90,7 +90,7 @@ public/.htaccess               preusmeritve in predpomnjenje za Apache/LiteSpeed
 
 - Pisavi **Cormorant Garamond** (naslovi) in **Poppins** (besedilo), nastavljeni v `app/layout.tsx`.
 - Barve so žetoni v `app/globals.css`: krem, pesek, travertin, rjava, zlato in izpeljanke.
-- Vodilnica naslovov je **1.12** (`--t-visina-naslov`, `app/globals.css:71`).
+- Vodilnica naslovov je **1.12** (`--t-visina-naslov`, `app/globals.css:69`).
 - **Ozadje** (`components/layout/Ozadje.tsx`): tanek vzorec lokov čez celo stran, pritrjen pod vsebino, s paralakso; ob drsenju zbledi. Svetle podlage sekcij so polprosojne, da vzorec preseva.
 - **Skrivnost** (`components/skrivnost/SkritiObok.tsx`): prvi lok z desne na vrhu ozadja se ob dolgem pritisku odpre v fotografijo dedka in fanta med gradnjo oboka v studiu, s stavkom iz `lib/vsebina.ts` (`skrivnost`).
 - **Zastor** (`components/ui/Zastor.tsx`): mehka kremna elipsa, ki pod sekcijami z veliko besedila (mnenja, kako do nas, vprašanja) potiši vzorec ozadja.
