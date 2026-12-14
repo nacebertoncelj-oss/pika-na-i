@@ -239,13 +239,13 @@ export function KatalogSeznam({ katalog, skupine }: { katalog: KatalogVnos[]; sk
                         <span className="sm:hidden"> · {cenaEur(s.cena)}</span>
                       </p>
                       <span className="mt-2 inline-block sm:hidden">
-                        <GumbRezerviraj id={s.id} majhen tih />
+                        <GumbRezerviraj id={s.id} tih />
                       </span>
                     </div>
 
                     <span className="hidden shrink-0 font-sans text-uvod tabular-nums sm:block">{cenaEur(s.cena)}</span>
                     <span className="hidden sm:block">
-                      <GumbRezerviraj id={s.id} majhen />
+                      <GumbRezerviraj id={s.id} />
                     </span>
                   </div>
 

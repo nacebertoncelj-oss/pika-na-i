@@ -43,24 +43,3 @@ export function Razkrij({
     </motion.div>
   )
 }
-
-/** Isto, a za sezname — vsak otrok pride z majhnim zamikom za prejšnjim. */
-export function RazkrijSeznam({
-  children,
-  zamikMed = 0.08,
-  className = '',
-}: {
-  children: ReactNode[]
-  zamikMed?: number
-  className?: string
-}) {
-  return (
-    <div className={className}>
-      {children.map((otrok, i) => (
-        <Razkrij key={i} zamik={i * zamikMed}>
-          {otrok}
-        </Razkrij>
-      ))}
-    </div>
-  )
-}

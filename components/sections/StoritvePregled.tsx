@@ -37,7 +37,6 @@ export function StoritvePregled() {
                         fill
                         sizes="(max-width: 640px) 50vw, 25vw"
                         className="group-hover:scale-105"
-                        style={{ objectPosition: skupina.slikaPolozaj }}
                       />
                     ) : (
                       <NadomestnaSlika />

@@ -11,9 +11,9 @@ import type { ReactNode } from 'react'
  * je razširila stran (navigacija je zdrsnila desno), fotografijo darilnega bona je
  * zameglila, na nogi pa pustila svetel odsev.
  */
-export function Zastor({ children, className = '' }: { children: ReactNode; className?: string }) {
+export function Zastor({ children }: { children: ReactNode }) {
   return (
-    <div className={className}>
+    <div>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_50%_50%_at_center,var(--color-krem)_0%,var(--color-krem)_52%,color-mix(in_oklab,var(--color-krem)_70%,transparent)_76%,transparent_100%)]"

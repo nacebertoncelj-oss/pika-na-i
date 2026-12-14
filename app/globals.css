@@ -9,7 +9,6 @@
   --color-krem: #faf6f0;
   --color-krem-topla: #f4ede2;
   --color-pesek: #eae1d4;
-  --color-pesek-temna: #ded2c1;
   --color-travertin: #cabfae;
   --color-rjava: #3b302b;
   --color-rjava-temna: #2a211d;
@@ -37,7 +36,6 @@
   --text-h1-velika: var(--t-h1-velika);
 
   --font-weight-naslovna: var(--t-teza-naslov);
-  --font-weight-telo: var(--t-teza-telo);
   --font-weight-oznaka: var(--t-teza-oznaka);
 
   --radius-mehko: 1.25rem;

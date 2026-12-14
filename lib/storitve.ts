@@ -16,8 +16,6 @@ export type Skupina = {
   storitve: Storitev[]
   odCene: number
   slika: string | null
-  /** CSS `object-position`, kadar sredina kadra ni tisto, kar hočemo pokazati. */
-  slikaPolozaj?: string
   /** Vrstice storitev brez sličic (pedikura). */
   brezSlik?: true
 }
@@ -40,7 +38,7 @@ const PRESLIKAVA_SKUPIN: Record<string, string> = {
  * `slika` prevlada nad samodejnim izborom. Rabimo jo tam, kjer v Lime bookingu
  * fotografij ni (depilacija) ali kjer prva storitev po ceni ne predstavlja skupine.
  */
-const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string; slikaPolozaj?: string; brezSlik?: true }[] = [
+const VRSTNI_RED: { ime: string; slug: string; povzetek: string; slika?: string; brezSlik?: true }[] = [
   {
     ime: 'Obrvi',
     slug: 'obrvi',
@@ -119,7 +117,7 @@ function ocisti(vrstica: (typeof cenik.storitve)[number]): Storitev & { skupina:
 
 const vseOciscene = cenik.storitve.map(ocisti)
 
-export const skupine: Skupina[] = VRSTNI_RED.map(({ ime, slug, povzetek, slika, slikaPolozaj, brezSlik }) => {
+export const skupine: Skupina[] = VRSTNI_RED.map(({ ime, slug, povzetek, slika, brezSlik }) => {
   const vSkupini = vseOciscene.filter((s) => s.skupina === ime)
 
   // Spa manikura je v Lime podvojena v dveh skupinah — obdržimo prvo.
@@ -138,14 +136,11 @@ export const skupine: Skupina[] = VRSTNI_RED.map(({ ime, slug, povzetek, slika, 
     storitve: brezSlik ? storitve.map((s) => ({ ...s, slika: null })) : storitve,
     odCene: storitve.length ? Math.min(...storitve.map((s) => s.cena)) : 0,
     slika: slikaSkupine,
-    slikaPolozaj,
     brezSlik,
   }
 }).filter((s) => s.storitve.length > 0)
 
 export const skupinaPoSlugu = (slug: string) => skupine.find((s) => s.slug === slug)
-
-export const vseStoritve = skupine.flatMap((s) => s.storitve)
 
 /** Storitev z vedenjem o skupini — za skupni katalog, kjer skupine niso več stene. */
 export type KatalogVnos = Storitev & {
@@ -153,17 +148,14 @@ export type KatalogVnos = Storitev & {
   skupinaSlug: string
   /** Fotografija skupine kot nadomestek, kadar storitev svoje nima. */
   skupinaSlika: string | null
-  /** Vrstni red v skupini (po ceni navzdol) — »priporočeno« razvrščanje. */
-  vrstniRed: number
 }
 
 export const katalog: KatalogVnos[] = skupine.flatMap((s) =>
-  s.storitve.map((st, i) => ({
+  s.storitve.map((st) => ({
     ...st,
     skupina: s.ime,
     skupinaSlug: s.slug,
     skupinaSlika: s.brezSlik ? null : s.slika,
-    vrstniRed: i,
   })),
 )
 

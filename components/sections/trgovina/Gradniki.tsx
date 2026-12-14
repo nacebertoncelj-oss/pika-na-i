@@ -62,14 +62,12 @@ export function Iskalnik({
 export function IzbiraRazvrstitve({
   vrednost,
   nastavi,
-  className = '',
 }: {
   vrednost: Razvrstitev
   nastavi: (v: Razvrstitev) => void
-  className?: string
 }) {
   return (
-    <label className={`relative inline-flex items-center ${className}`}>
+    <label className="relative inline-flex items-center">
       <span className="sr-only">Razvrsti</span>
       <select
         value={vrednost}
@@ -96,15 +94,11 @@ export function IzbiraRazvrstitve({
 
 export function GumbRezerviraj({
   id,
-  majhen = false,
   tih = false,
-  className = '',
 }: {
   id: number
-  majhen?: boolean
   /** Obrobljen, brez polnila — za telefon, kjer polni gumb v vsaki vrstici preglasi seznam. */
   tih?: boolean
-  className?: string
 }) {
   return (
     <a
@@ -116,8 +110,7 @@ export function GumbRezerviraj({
         tih
           ? 'border border-rjava/25 text-besedilo hover:border-rjava/60 hover:bg-krem-topla'
           : 'bg-rjava text-krem hover:bg-rjava-temna',
-        majhen ? (tih ? 'h-9 px-4 text-malo' : 'h-10 px-4 text-malo') : 'h-11 px-5 text-nav',
-        className,
+        tih ? 'h-9 px-4 text-malo' : 'h-10 px-4 text-malo',
       ].join(' ')}
     >
       Rezerviraj

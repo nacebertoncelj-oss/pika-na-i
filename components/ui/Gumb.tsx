@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import type { ComponentProps, ReactNode } from 'react'
 
-type Videz = 'polni' | 'obrobljeni' | 'tihi' | 'svetli' | 'obrobljeniSvetli'
+type Videz = 'polni' | 'obrobljeni' | 'svetli' | 'obrobljeniSvetli'
 type Velikost = 'srednji' | 'velik'
 
 const videzi: Record<Videz, string> = {
@@ -9,7 +9,6 @@ const videzi: Record<Videz, string> = {
     'bg-rjava text-krem hover:bg-rjava-temna shadow-dvig hover:shadow-plavajoce',
   obrobljeni:
     'border border-rjava/25 text-besedilo hover:border-rjava/60 hover:bg-krem-topla',
-  tihi: 'text-besedilo/80 hover:text-besedilo',
   /* Za temne podlage. */
   svetli: 'bg-krem text-rjava-temna hover:bg-bela shadow-dvig hover:shadow-plavajoce',
   obrobljeniSvetli: 'border border-krem/30 text-krem hover:border-krem/70 hover:bg-krem/10',
@@ -70,13 +69,13 @@ export function Puscica({ className = '' }: { className?: string }) {
 }
 
 /* Zatič na zemljevidu: gumb odpre zemljevid/navigacijo, ne notranje strani. */
-export function IkonaZemljevid({ className = '' }: { className?: string }) {
+export function IkonaZemljevid() {
   return (
     <svg
       viewBox="0 0 20 20"
       fill="none"
       aria-hidden="true"
-      className={`size-[18px] transition-transform duration-300 ease-mehko group-hover:-translate-y-0.5 ${className}`}
+      className="size-[18px] transition-transform duration-300 ease-mehko group-hover:-translate-y-0.5"
     >
       <path
         d="M10 18s5.5-4.9 5.5-9.3A5.5 5.5 0 0 0 4.5 8.7C4.5 13.1 10 18 10 18Z"

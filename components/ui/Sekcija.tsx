@@ -1,16 +1,15 @@
 import type { ReactNode } from 'react'
 
-type Podlaga = 'krem' | 'topla' | 'pesek' | 'temna'
+type Podlaga = 'krem' | 'topla' | 'pesek'
 
 /*
   Svetle podlage so razredi iz globals.css, ne Tailwind barve: so polprosojne,
-  da vzorec lokov v ozadju preseva. Temna ostane vedno polna.
+  da vzorec lokov v ozadju preseva.
 */
 const podlage: Record<Podlaga, string> = {
   krem: 'podlaga-krem text-besedilo',
   topla: 'podlaga-topla text-besedilo',
   pesek: 'podlaga-pesek text-besedilo',
-  temna: 'bg-rjava text-krem',
 }
 
 export function Sekcija({
@@ -45,26 +44,16 @@ export function GlavaSekcije({
   nadnaslov,
   naslov,
   uvod,
-  sredinsko = true,
-  svetlo = false,
 }: {
   nadnaslov?: string
   naslov: string
   uvod?: string
-  sredinsko?: boolean
-  svetlo?: boolean
 }) {
   return (
-    <div className={sredinsko ? 'mx-auto max-w-2xl text-center' : 'max-w-2xl'}>
-      {nadnaslov && (
-        <p className={`nadnaslov mb-5 ${svetlo ? 'text-krem/55' : ''}`}>{nadnaslov}</p>
-      )}
+    <div className="mx-auto max-w-2xl text-center">
+      {nadnaslov && <p className="nadnaslov mb-5">{nadnaslov}</p>}
       <h2 className="text-h2">{naslov}</h2>
-      {uvod && (
-        <p className={`mt-6 text-uvod leading-relaxed ${svetlo ? 'text-krem/70' : 'text-tiho'}`}>
-          {uvod}
-        </p>
-      )}
+      {uvod && <p className="mt-6 text-uvod leading-relaxed text-tiho">{uvod}</p>}
     </div>
   )
 }
