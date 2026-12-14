@@ -27,7 +27,7 @@ export function Noga() {
 
         <div className="grid gap-12 py-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <h2 className="mb-5 font-sans text-drobno font-oznaka uppercase tracking-[0.12em] text-krem/50">
+            <h2 className="mali-naslov mb-5 text-krem/50">
               Studio
             </h2>
             <address className="space-y-1.5 text-telo not-italic leading-relaxed text-krem/75">
@@ -38,7 +38,7 @@ export function Noga() {
           </div>
 
           <div>
-            <h2 className="mb-5 font-sans text-drobno font-oznaka uppercase tracking-[0.12em] text-krem/50">
+            <h2 className="mali-naslov mb-5 text-krem/50">
               Kontakt
             </h2>
             <ul className="space-y-1.5 text-telo text-krem/75">
@@ -61,14 +61,14 @@ export function Noga() {
           </div>
 
           <div>
-            <h2 className="mb-5 font-sans text-drobno font-oznaka uppercase tracking-[0.12em] text-krem/50">
+            <h2 className="mali-naslov mb-5 text-krem/50">
               Naročanje
             </h2>
             <p className="text-telo leading-relaxed text-krem/75">{studio.poDogovoru}</p>
           </div>
 
           <div>
-            <h2 className="mb-5 font-sans text-drobno font-oznaka uppercase tracking-[0.12em] text-krem/50">
+            <h2 className="mali-naslov mb-5 text-krem/50">
               Navigacija
             </h2>
             <ul className="space-y-1.5 text-telo text-krem/75">

@@ -6,7 +6,7 @@ import { useState } from 'react'
 import { SlikaUmirjena } from '@/components/ui/SlikaUmirjena'
 import { cenaEur, trajanje, type KatalogVnos, type Skupina } from '@/lib/storitve'
 
-import { Cip, GumbRezerviraj, Iskalnik, IzbiraRazvrstitve, NiZadetkov, OpisStoritve } from './Gradniki'
+import { Cip, GumbRezerviraj, IkonaLupa, Iskalnik, IzbiraRazvrstitve, NiZadetkov, OpisStoritve } from './Gradniki'
 import {
   PRAZNI_FILTRI,
   TRAJANJA,
@@ -161,10 +161,7 @@ export function KatalogSeznam({ katalog, skupine }: { katalog: KatalogVnos[]; sk
                   : 'border-travertin/50 bg-bela text-besedilo'
               }`}
             >
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" className="size-4">
-                <circle cx="9" cy="9" r="5.5" stroke="currentColor" strokeWidth="1.4" />
-                <path d="M13.5 13.5 17 17" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
-              </svg>
+              <IkonaLupa className="size-4" />
             </button>
             <Cip izbran={filtri.skupine.length === 0} onClick={() => nastaviFiltre((f) => ({ ...f, skupine: [] }))}>
               Vse

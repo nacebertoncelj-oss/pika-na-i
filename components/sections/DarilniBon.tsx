@@ -37,7 +37,7 @@ export function DarilniBon() {
           </Razkrij>
 
           <Razkrij zamik={0.1}>
-            <div className="relative aspect-4/5 overflow-hidden rounded-slika bg-travertin/40">
+            <div className="okvir-slike bg-travertin/40">
               {bon.slika ? (
                 <Image src={bon.slika} alt="Darilni bon studia Pika na i" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
               ) : (

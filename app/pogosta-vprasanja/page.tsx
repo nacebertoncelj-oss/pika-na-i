@@ -53,7 +53,7 @@ export default function VprasanjaPage() {
           <div className="grid gap-8 sm:grid-cols-2">
             {v.koraki.map((sklop) => (
               <div key={sklop.naslov}>
-                <h4 className="mb-3 font-sans text-drobno font-oznaka uppercase tracking-[0.12em] text-besedilo/50">
+                <h4 className="mali-naslov mb-3 text-besedilo/50">
                   {sklop.naslov}
                 </h4>
                 <ol className="space-y-2">

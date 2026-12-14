@@ -65,7 +65,7 @@ export function KakoDoNasIzsek() {
 function Podatek({ naslov, children }: { naslov: string; children: React.ReactNode }) {
   return (
     <div className="border-t border-travertin/45 pt-4 first:border-t-0 first:pt-0">
-      <h3 className="mb-2 font-sans text-drobno font-oznaka uppercase tracking-[0.12em] text-besedilo/50">
+      <h3 className="mali-naslov mb-2 text-besedilo/50">
         {naslov}
       </h3>
       {children}

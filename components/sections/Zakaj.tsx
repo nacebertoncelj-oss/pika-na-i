@@ -17,7 +17,7 @@ export function Zakaj() {
           {zakaj.razlogi.map((razlog, i) => (
             <Razkrij key={razlog.naslov} zamik={i * 0.1}>
               <li>
-                <div className="relative aspect-4/5 overflow-hidden rounded-slika bg-pesek">
+                <div className="okvir-slike">
                   {razlog.slika ? (
                     <Image
                       src={razlog.slika}

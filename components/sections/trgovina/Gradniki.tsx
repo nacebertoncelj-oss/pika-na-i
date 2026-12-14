@@ -10,6 +10,15 @@ import { RAZVRSTITVE, type Razvrstitev } from './skupno'
 
 /* Drobni gradniki kataloga. */
 
+export function IkonaLupa({ className }: { className: string }) {
+  return (
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" className={className}>
+      <circle cx="9" cy="9" r="5.5" stroke="currentColor" strokeWidth="1.4" />
+      <path d="M13.5 13.5 17 17" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+    </svg>
+  )
+}
+
 export function Iskalnik({
   vrednost,
   nastavi,
@@ -25,15 +34,7 @@ export function Iskalnik({
   return (
     <label className={`relative block ${className}`}>
       <span className="sr-only">Išči storitev</span>
-      <svg
-        viewBox="0 0 20 20"
-        fill="none"
-        aria-hidden="true"
-        className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-tiho"
-      >
-        <circle cx="9" cy="9" r="5.5" stroke="currentColor" strokeWidth="1.4" />
-        <path d="M13.5 13.5 17 17" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
-      </svg>
+      <IkonaLupa className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-tiho" />
       <input
         type="search"
         autoFocus={samoFokus}

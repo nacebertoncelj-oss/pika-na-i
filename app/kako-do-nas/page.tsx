@@ -132,7 +132,7 @@ export default function KakoDoNasPage() {
 function Blok({ naslov, children }: { naslov: string; children: React.ReactNode }) {
   return (
     <div className="border-t border-travertin/45 pt-6 first:border-t-0 first:pt-0">
-      <h2 className="mb-3 font-sans text-drobno font-oznaka uppercase tracking-[0.12em] text-besedilo/50">
+      <h2 className="mali-naslov mb-3 text-besedilo/50">
         {naslov}
       </h2>
       {children}

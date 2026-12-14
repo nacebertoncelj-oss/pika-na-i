@@ -12,7 +12,7 @@ export function ONas() {
       <Vsebnik>
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
           <Razkrij>
-            <div className="relative mx-auto aspect-4/5 w-full max-w-md overflow-hidden rounded-slika bg-pesek">
+            <div className="okvir-slike mx-auto w-full max-w-md">
               {oNas.portret ? (
                 <Image src={oNas.portret} alt="Pika, ustanoviteljica studia" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
               ) : (

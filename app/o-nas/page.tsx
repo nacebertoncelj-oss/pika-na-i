@@ -23,7 +23,7 @@ export default function ONasPage() {
         <Vsebnik>
           <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
             <Razkrij>
-              <div className="relative aspect-4/5 overflow-hidden rounded-slika bg-pesek lg:sticky lg:top-28">
+              <div className="okvir-slike lg:sticky lg:top-28">
                 {oNas.portret ? (
                   <Image src={oNas.portret} alt="Pika, ustanoviteljica studia" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
                 ) : (
@@ -63,7 +63,7 @@ export default function ONasPage() {
             {ekipa.map((clanica, i) => (
               <Razkrij key={clanica.ime} zamik={i * 0.1}>
                 <li>
-                  <div className="relative aspect-4/5 overflow-hidden rounded-slika bg-pesek">
+                  <div className="okvir-slike">
                     {clanica.portret ? (
                       <Image src={clanica.portret} alt={clanica.ime} fill sizes="(max-width: 640px) 100vw, 33vw" className={`object-cover ${clanica.izrez ?? ''}`} />
                     ) : (

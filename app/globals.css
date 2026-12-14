@@ -151,6 +151,24 @@
     color: var(--color-tiho);
   }
 
+  /* Droben naslov nad podatkom (noga, kako do nas, vprašanja). Barvo in odmik doda komponenta. */
+  .mali-naslov {
+    font-family: var(--font-sans);
+    font-size: var(--t-drobno);
+    font-weight: var(--t-teza-oznaka);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* Okvir pokončne fotografije 4:5 z zaobljenimi robovi. */
+  .okvir-slike {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: var(--radius-slika);
+    background-color: var(--color-pesek);
+  }
+
   .obrobljena-kartica {
     background-color: var(--color-bela);
     border: 1px solid color-mix(in oklab, var(--color-travertin) 45%, transparent);
